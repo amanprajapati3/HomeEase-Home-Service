@@ -6,6 +6,7 @@ import {
 import type { IconType } from "react-icons";
 import { site, type HomeServiceMissionVisionData } from "@/data";
 import SectionHeading from "../../common/SectionHeading";
+import ScrollReveal from "../../common/ScrollReveal";
 
 const cardIcons: Record<string, IconType> = {
   compass: FiCompass,
@@ -33,13 +34,16 @@ export default function MissionVision() {
 
           {/* Mission & Vision Cards Grid */}
           <div className="mt-10 grid grid-cols-1 gap-7 md:grid-cols-2 lg:mt-12 lg:gap-8">
-            {data.cards.map((card) => {
+            {data.cards.map((card, index) => {
               const Icon = cardIcons[card.iconName] ?? FiCompass;
               const isDark = card.theme === "dark";
 
               return (
-                <article
+                <ScrollReveal
+                  as="article"
                   key={card.id}
+                  variant={index % 2 === 0 ? "left" : "right"}
+                  delay={index * 0.1}
                   className={`group relative overflow-hidden rounded-[26px] border p-7 transition-all duration-300 ease-out hover:-translate-y-1.5 sm:p-9 lg:p-10 ${
                     isDark
                       ? "border-[#123663] bg-gradient-to-br from-[#0a274c] via-[#072040] to-[#051830] text-white shadow-[0_22px_50px_-15px_rgba(7,32,64,0.45)] hover:shadow-[0_28px_60px_-15px_rgba(7,32,64,0.6)]"
@@ -107,8 +111,8 @@ export default function MissionVision() {
 
                   {/* Bullet Checklist */}
                   <ul className="mt-6 space-y-3.5">
-                    {card.points.map((point) => (
-                      <li key={point} className="flex items-start gap-3">
+                    {card.points.map((point, pointIndex) => (
+                      <ScrollReveal as="li" key={point} variant="up" delay={pointIndex * 0.07} className="flex items-start gap-3">
                         <span
                           className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full ${
                             isDark
@@ -125,10 +129,10 @@ export default function MissionVision() {
                         >
                           {point}
                         </span>
-                      </li>
+                      </ScrollReveal>
                     ))}
                   </ul>
-                </article>
+                </ScrollReveal>
               );
             })}
           </div>

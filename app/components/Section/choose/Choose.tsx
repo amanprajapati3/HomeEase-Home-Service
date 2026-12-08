@@ -8,6 +8,7 @@ import {
 import type { IconType } from "react-icons";
 import { site } from "@/data";
 import SectionHeading from "../../common/SectionHeading";
+import ScrollReveal from "../../common/ScrollReveal";
 
 const featureIcons: Record<string, IconType> = {
   award: FiAward,
@@ -36,7 +37,7 @@ export default function ChooseUs() {
           />
 
           <div className="mt-12 grid items-center gap-x-10 gap-y-12 md:grid-cols-2 lg:grid-cols-[0.85fr_1.5fr_0.9fr] lg:gap-x-8">
-          <div className="order-2 mx-auto w-full max-w-[300px] md:order-2 lg:order-1">
+          <ScrollReveal variant="left" className="order-2 mx-auto w-full max-w-[300px] md:order-2 lg:order-1">
             <div className="relative mx-auto aspect-[0.8] w-full">
               <div
                 aria-hidden="true"
@@ -52,16 +53,19 @@ export default function ChooseUs() {
                 />
               </div>
             </div>
-          </div>
+          </ScrollReveal>
 
           <div className="order-1 md:col-span-2 md:order-1 lg:col-span-1 lg:order-2">
             <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5">
-              {data.features.map((feature) => {
+              {data.features.map((feature, index) => {
                 const Icon = featureIcons[feature.iconName] ?? FiAward;
 
                 return (
-                  <li
+                  <ScrollReveal
+                    as="li"
                     key={feature.id}
+                    variant="up"
+                    delay={index * 0.08}
                     className="group relative flex h-full w-full items-start gap-3.5 overflow-hidden rounded-xl border border-slate-200/75 bg-white p-4 text-left transition-all duration-300 ease-out hover:-translate-y-1 hover:border-sky-200 hover:bg-gradient-to-br hover:from-sky-50/90 hover:via-white hover:to-orange-50/40 hover:shadow-[0_14px_30px_-10px_rgba(43,136,214,0.22)]"
                   >
                     {/* Left hover accent bar */}
@@ -86,13 +90,13 @@ export default function ChooseUs() {
                         {feature.description}
                       </span>
                     </span>
-                  </li>
+                  </ScrollReveal>
                 );
               })}
             </ul>
           </div>
 
-          <div className="order-3 mx-auto hidden w-full max-w-[340px] md:order-3 md:block lg:max-w-none">
+          <ScrollReveal variant="right" delay={0.1} className="order-3 mx-auto hidden w-full max-w-[340px] md:order-3 md:block lg:max-w-none">
             <div className="relative mx-auto h-[260px] w-full overflow-hidden sm:h-[320px]">
               <Image
                 src={data.personImage}
@@ -107,7 +111,7 @@ export default function ChooseUs() {
                 className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-white to-transparent"
               />
             </div>
-          </div>
+          </ScrollReveal>
           </div>
         </div>
       </section>

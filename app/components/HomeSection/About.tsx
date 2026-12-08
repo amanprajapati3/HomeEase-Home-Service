@@ -4,6 +4,7 @@ import { FiArrowRight, FiClock, FiHeart, FiShield, FiUsers } from "react-icons/f
 import type { IconType } from "react-icons";
 import { site } from "../../../data";
 import SectionHeading from "../common/SectionHeading";
+import ScrollReveal from "../common/ScrollReveal";
 
 const valueIcons: Record<string, IconType> = {
   "shield-check": FiShield,
@@ -22,7 +23,7 @@ export default function About({ showButton = true }: AboutProps) {
   return (
     <section id="about" className="scroll-mt-24 bg-white py-8 md:py-12">
       <div className="mx-auto grid max-w-7xl  gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20 lg:px-10">
-        <div className="relative mx-auto w-full max-w-xl pb-8 pr-8">
+        <ScrollReveal variant="left" className="relative mx-auto w-full max-w-xl pb-8 pr-8">
           <div className="relative aspect-[1.08] overflow-hidden rounded-[2rem] shadow-xl shadow-blue-950/10">
             <Image
               src={data.sideImages.mainLeft}
@@ -54,7 +55,7 @@ export default function About({ showButton = true }: AboutProps) {
               </span>
             </span>
           </div>
-        </div>
+        </ScrollReveal>
         <div>
           <SectionHeading
             badge={data.subTitle}
@@ -62,31 +63,32 @@ export default function About({ showButton = true }: AboutProps) {
             description={data.desc}
           />
           <div className="mt-5 grid grid-cols-2 gap-4 sm:gap-5">
-            {data.values.map((value) => {
+            {data.values.map((value, index) => {
               const Icon = valueIcons[value.iconName] ?? FiShield;
 
               return (
-                <div
-                  key={value.id}
-                  className="group flex items-center sm:gap-4 gap-2 rounded-2xl border border-slate-100 bg-white p-2 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-blue-100 hover:shadow-lg"
-                >
-                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-[#12477f] transition-colors duration-200 group-hover:bg-[#12477f] group-hover:text-white sm:h-16 sm:w-16">
-                    <Icon aria-hidden="true" size={34} />
-                  </span>
-                  <span className="text-sm font-bold leading-6 text-[#12355d] sm:text-lg">
-                    {value.title} <span className="text-orange-500">{value.highlightedTitle}</span>
-                  </span>
-                </div>
+                <ScrollReveal key={value.id} variant="up" delay={index * 0.08}>
+                  <div className="group flex items-center sm:gap-4 gap-2 rounded-2xl border border-slate-100 bg-white p-2 shadow-sm transition duration-200 hover:-translate-y-1 hover:border-blue-100 hover:shadow-lg">
+                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-[#12477f] transition-colors duration-200 group-hover:bg-[#12477f] group-hover:text-white sm:h-16 sm:w-16">
+                      <Icon aria-hidden="true" size={34} />
+                    </span>
+                    <span className="text-sm font-bold leading-6 text-[#12355d] sm:text-lg">
+                      {value.title} <span className="text-orange-500">{value.highlightedTitle}</span>
+                    </span>
+                  </div>
+                </ScrollReveal>
               );
             })}
           </div>
           {showButton && (
-            <Link
-              href={data.button.href}
-              className="mt-8 inline-flex min-h-12 items-center gap-2 rounded-full bg-[#12477f] px-6 py-3 text-base font-bold text-white transition hover:bg-[#0c345e]"
-            >
-              {data.button.label}<FiArrowRight aria-hidden="true" />
-            </Link>
+            <ScrollReveal variant="up" delay={0.2}>
+              <Link
+                href={data.button.href}
+                className="mt-8 inline-flex min-h-12 items-center gap-2 rounded-full  px-6 py-3 text-base font-bold bg-orange-500 text-white shadow-lg shadow-orange-500/25 hover:bg-orange-600"
+              >
+                {data.button.label}<FiArrowRight aria-hidden="true" />
+              </Link>
+            </ScrollReveal>
           )}
         </div>
       </div>

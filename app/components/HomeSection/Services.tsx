@@ -15,6 +15,7 @@ import {
 import type { IconType } from "react-icons";
 import { site } from "../../../data";
 import SectionHeading from "../common/SectionHeading";
+import ScrollReveal from "../common/ScrollReveal";
 
 const serviceIcons: Record<string, IconType> = {
   "air-conditioner": FiWind,
@@ -102,12 +103,15 @@ export default function Services({
               : "mt-12 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth pb-2 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
           }
         >
-          {services.map((service) => {
+          {services.map((service, index) => {
             const Icon = serviceIcons[service.iconName] ?? FiTool;
 
             return (
-              <article
+              <ScrollReveal
+                as="article"
                 key={service.id}
+                variant="up"
+                delay={(index % 4) * 0.1}
                 className={
                   isGrid
                     ? "group w-full shrink-0 snap-start sm:w-auto sm:shrink"
@@ -144,13 +148,13 @@ export default function Services({
                     </p>
                     <Link
                       href={service.href}
-                      className="mx-auto mt-2 inline-flex min-h-11 items-center gap-2 rounded-full border border-[#12477f] px-5 py-2.5 text-sm font-bold text-[#12477f] transition hover:bg-[#12477f] hover:text-white"
+                      className="mx-auto mt-2 inline-flex min-h-11 items-center gap-2 rounded-full  px-5 py-2.5 text-sm font-bold bg-orange-500 text-white shadow-lg shadow-orange-500/25 hover:bg-orange-600"
                     >
                       {service.label}<FiArrowRight aria-hidden="true" />
                     </Link>
                   </div>
                 </div>
-              </article>
+              </ScrollReveal>
             );
           })}
         </div>
@@ -178,7 +182,7 @@ export default function Services({
           <div className="mt-9 text-center">
             <Link
               href={data.button.href}
-              className="inline-flex min-h-12 items-center gap-2 rounded-full bg-[#12477f] px-6 py-3 text-base font-bold text-white transition hover:bg-[#0c345e]"
+              className="inline-flex min-h-12 items-center gap-2 rounded-full px-6 py-3 text-base font-bold text-white transition bg-orange-500  shadow-lg shadow-orange-500/25 hover:bg-orange-600"
             >
               {data.button.label}<FiArrowRight aria-hidden="true" />
             </Link>

@@ -14,6 +14,7 @@ import {
 } from "react-icons/fi";
 import type { HomeServiceLegalPageData } from "@/data";
 import SectionHeading from "../../common/SectionHeading";
+import ScrollReveal from "../../common/ScrollReveal";
 
 const defaultIcons: IconType[] = [
   FiFileText,
@@ -47,10 +48,12 @@ export default function LegalContent({ page, ui }: LegalContentProps) {
             }
             description={page.description}
           />
-          <p className="inline-flex shrink-0 items-center gap-2 self-start rounded-full border border-blue-100 bg-white px-4 py-2 text-sm font-semibold text-[#173c69] shadow-sm md:self-auto">
-            <FiClock aria-hidden="true" className="text-orange-500" />
-            {ui.updatedLabel}: {page.updated}
-          </p>
+          <ScrollReveal variant="fade" delay={0.1}>
+            <p className="inline-flex shrink-0 items-center gap-2 self-start rounded-full border border-blue-100 bg-white px-4 py-2 text-sm font-semibold text-[#173c69] shadow-sm md:self-auto">
+              <FiClock aria-hidden="true" className="text-orange-500" />
+              {ui.updatedLabel}: {page.updated}
+            </p>
+          </ScrollReveal>
         </div>
 
         <ul className="mt-10 divide-y divide-slate-200/80 overflow-hidden rounded-2xl border border-slate-200/80 bg-white shadow-sm">
@@ -59,10 +62,7 @@ export default function LegalContent({ page, ui }: LegalContentProps) {
             const number = String(index + 1).padStart(2, "0");
 
             return (
-              <li
-                key={point.title}
-                className="group relative transition-colors duration-300 ease-out hover:bg-[#f4f8ff]"
-              >
+              <ScrollReveal as="li" key={point.title} variant="up" delay={Math.min(index * 0.04, 0.35)} className="group relative transition-colors duration-300 ease-out hover:bg-[#f4f8ff]">
                 <span
                   aria-hidden="true"
                   className="absolute inset-y-0 left-0 w-1 origin-center scale-y-0 bg-gradient-to-b from-[#12477f] to-orange-500 transition-transform duration-300 ease-out group-hover:scale-y-100"
@@ -93,12 +93,12 @@ export default function LegalContent({ page, ui }: LegalContentProps) {
                     <span>{ui.commitmentLabel}</span>
                   </div>
                 </div>
-              </li>
+              </ScrollReveal>
             );
           })}
         </ul>
 
-        <div className="mt-10 flex flex-col gap-3 rounded-2xl border border-blue-100 bg-white px-5 py-5 shadow-sm sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <ScrollReveal variant="up" delay={0.05} className="mt-10 flex flex-col gap-3 rounded-2xl border border-blue-100 bg-white px-5 py-5 shadow-sm sm:flex-row sm:items-center sm:justify-between sm:px-6">
           <div className="flex items-start gap-3">
             <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-orange-50 text-orange-500">
               <FiMail aria-hidden="true" size={18} />
@@ -115,7 +115,7 @@ export default function LegalContent({ page, ui }: LegalContentProps) {
           >
             {ui.contactCta.label}
           </a>
-        </div>
+        </ScrollReveal>
       </div>
     </section>
   );

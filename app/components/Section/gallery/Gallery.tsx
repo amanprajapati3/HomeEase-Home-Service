@@ -11,6 +11,7 @@ import {
 import { site } from "@/data";
 import BreadcrumbBanner from "../../common/BreadcrumbBanner";
 import SectionHeading from "../../common/SectionHeading";
+import ScrollReveal from "../../common/ScrollReveal";
 
 export default function Gallery() {
   const data = site.gallery;
@@ -74,7 +75,7 @@ export default function Gallery() {
           />
 
           {/* Filter Pills */}
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-2.5">
+          <ScrollReveal variant="up" delay={0.05} className="mt-8 flex flex-wrap items-center justify-center gap-2.5">
             {data.categories.map((category) => {
               const active = selectedCategory === category;
               return (
@@ -95,7 +96,7 @@ export default function Gallery() {
                 </button>
               );
             })}
-          </div>
+          </ScrollReveal>
 
           {/* Bento Gallery Cards Grid */}
           <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-12 lg:gap-6">
@@ -115,13 +116,13 @@ export default function Gallery() {
                 : "h-[260px] sm:h-[280px] lg:col-span-4";
 
               return (
-                <button
-                  key={item.id}
-                  type="button"
-                  onClick={() => setLightboxIndex(idx)}
-                  aria-label={`View ${item.title} in full screen`}
-                  className={`group relative w-full cursor-pointer overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-100 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-300 hover:shadow-xl hover:shadow-blue-950/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 ${bentoClass}`}
-                >
+                <ScrollReveal key={item.id} variant="scale" delay={(idx % 6) * 0.06} className={bentoClass}>
+                  <button
+                    type="button"
+                    onClick={() => setLightboxIndex(idx)}
+                    aria-label={`View ${item.title} in full screen`}
+                    className="group relative h-full w-full cursor-pointer overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-100 text-left shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-300 hover:shadow-xl hover:shadow-blue-950/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-orange-500"
+                  >
                   <Image
                     src={item.image}
                     alt={item.alt}
@@ -155,7 +156,8 @@ export default function Gallery() {
                       {item.title}
                     </p>
                   </div>
-                </button>
+                  </button>
+                </ScrollReveal>
               );
             })}
           </div>

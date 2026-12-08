@@ -13,6 +13,7 @@ import type { IconType } from "react-icons";
 import { site } from "@/data";
 import BreadcrumbBanner from "../../common/BreadcrumbBanner";
 import SectionHeading from "../../common/SectionHeading";
+import ScrollReveal from "../../common/ScrollReveal";
 
 const socialIcons: Record<string, IconType> = {
   phone: FiPhone,
@@ -103,9 +104,12 @@ export default function Team() {
 
           {/* 3-Column Team Grid */}
           <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
-            {data.members.map((member) => (
-              <article
+            {data.members.map((member, index) => (
+              <ScrollReveal
+                as="article"
                 key={member.id}
+                variant="scale"
+                delay={(index % 3) * 0.1}
                 className="group overflow-hidden rounded-2xl border border-slate-200/85 bg-white shadow-[0_12px_30px_-12px_rgba(18,53,93,0.1)] transition-all duration-300 hover:-translate-y-1.5 hover:border-orange-200 hover:shadow-[0_20px_40px_-14px_rgba(18,53,93,0.18)]"
               >
                 {/* Portrait Frame with Slide-Up Social Overlay on Hover */}
@@ -157,7 +161,7 @@ export default function Team() {
                     View Profile <span aria-hidden="true">→</span>
                   </Link>
                 </div>
-              </article>
+              </ScrollReveal>
             ))}
           </div>
         </div>

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { FiArrowRight, FiPhone } from "react-icons/fi";
 import type { IconType } from "react-icons";
 import { site } from "../../../data";
+import ScrollReveal from "../common/ScrollReveal";
 
 const ctaIcons: Record<string, IconType> = {
   "arrow-right": FiArrowRight,
@@ -15,7 +16,7 @@ export default function CtaBanner() {
   return (
     <section id="cta" className="scroll-mt-24 bg-white py-8 sm:py-12">
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-        <div className="relative isolate overflow-hidden rounded-[2rem] px-6 py-8 text-center shadow-xl shadow-blue-950/10 sm:px-10 sm:py-10 lg:px-16 lg:py-12">
+        <ScrollReveal variant="scale" className="relative isolate overflow-hidden rounded-[2rem] px-6 py-8 text-center shadow-xl shadow-blue-950/10 sm:px-10 sm:py-10 lg:px-16 lg:py-12">
           <Image
             src={data.bgImageUrl}
             alt="HomeEase professional at work"
@@ -37,26 +38,27 @@ export default function CtaBanner() {
             </h2>
 
             <div className="mt-6 flex flex-wrap justify-center gap-3">
-              {data.buttons.map((button) => {
+              {data.buttons.map((button, index) => {
                 const Icon = ctaIcons[button.icon] ?? FiArrowRight;
                 return (
-                  <Link
-                    key={button.label}
-                    href={button.href}
-                    className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold transition duration-200 hover:-translate-y-0.5 sm:text-base ${
-                      button.variant === "primary"
-                        ? "bg-orange-500 text-white shadow-lg shadow-orange-500/25 hover:bg-orange-600"
-                        : "border border-white/60 bg-white/10 text-white backdrop-blur hover:border-white hover:bg-white hover:text-[#12477f]"
-                    }`}
-                  >
-                    {button.label}
-                    <Icon aria-hidden="true" />
-                  </Link>
+                  <ScrollReveal key={button.label} variant="up" delay={0.1 + index * 0.08}>
+                    <Link
+                      href={button.href}
+                      className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold transition duration-200 hover:-translate-y-0.5 sm:text-base ${
+                        button.variant === "primary"
+                          ? "bg-orange-500 text-white shadow-lg shadow-orange-500/25 hover:bg-orange-600"
+                          : "border border-white/60 bg-white/10 text-white backdrop-blur hover:border-white hover:bg-white hover:text-[#12477f]"
+                      }`}
+                    >
+                      {button.label}
+                      <Icon aria-hidden="true" />
+                    </Link>
+                  </ScrollReveal>
                 );
               })}
             </div>
           </div>
-        </div>
+        </ScrollReveal>
       </div>
     </section>
   );

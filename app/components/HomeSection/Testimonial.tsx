@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { FiArrowLeft, FiArrowRight, FiStar } from "react-icons/fi";
 import { site } from "../../../data";
 import SectionHeading from "../common/SectionHeading";
+import ScrollReveal from "../common/ScrollReveal";
 
 function getVisibleCount() {
   if (typeof window === "undefined") return 4;
@@ -86,7 +87,7 @@ export default function Testimonial({
             {showViewAll && (
               <Link
                 href={data.button.href}
-                className="inline-flex min-h-12 shrink-0 items-center gap-2 self-start rounded-full bg-[#12477f] px-6 py-3 text-base font-bold text-white transition hover:bg-[#0c345e] sm:self-auto"
+                className="inline-flex min-h-12 shrink-0 items-center gap-2 self-start rounded-full  px-6 py-3 text-base font-bold bg-orange-500 text-white shadow-lg shadow-orange-500/25 hover:bg-orange-600 sm:self-auto"
               >
                 {data.button.label}<FiArrowRight aria-hidden="true" />
               </Link>
@@ -98,9 +99,12 @@ export default function Testimonial({
             onScroll={handleScroll}
             className="flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth pb-2 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden sm:grid sm:grid-cols-2 sm:overflow-visible sm:pb-0 lg:grid-cols-4"
           >
-            {items.map((item) => (
-              <article
+            {items.map((item, index) => (
+              <ScrollReveal
+                as="article"
                 key={item.id}
+                variant="up"
+                delay={(index % 4) * 0.1}
                 className="w-full shrink-0 snap-start sm:w-auto sm:shrink"
               >
                 <div className="flex h-full flex-col rounded-2xl border border-white bg-white p-5 shadow-lg shadow-blue-950/5 transition duration-300 hover:-translate-y-1 hover:shadow-xl sm:p-6">
@@ -131,7 +135,7 @@ export default function Testimonial({
                     </span>
                   </div>
                 </div>
-              </article>
+              </ScrollReveal>
             ))}
           </div>
 
@@ -162,9 +166,10 @@ export default function Testimonial({
       className="scroll-mt-24 overflow-x-hidden bg-[#edf4ff] py-8 sm:py-12"
     >
       <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 sm:gap-10 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16 lg:px-10">
-        <div className="min-w-0">
+        <ScrollReveal variant="left" className="min-w-0">
           <div className="flex items-start justify-between gap-4">
             <SectionHeading
+              animate={false}
               badge={data.badge}
               title={
                 <>
@@ -206,9 +211,9 @@ export default function Testimonial({
               <FiArrowRight aria-hidden="true" />
             </Link>
           )}
-        </div>
+        </ScrollReveal>
 
-        <div className="min-w-0 w-full">
+        <ScrollReveal variant="right" delay={0.1} className="min-w-0 w-full">
           <div
             ref={scrollerRef}
             onScroll={handleScroll}
@@ -286,7 +291,7 @@ export default function Testimonial({
               </div>
             </div>
           )}
-        </div>
+        </ScrollReveal>
       </div>
     </section>
   );

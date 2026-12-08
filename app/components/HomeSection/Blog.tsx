@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { FiArrowRight, FiClock, FiUser } from "react-icons/fi";
 import { site } from "../../../data";
 import SectionHeading from "../common/SectionHeading";
+import ScrollReveal from "../common/ScrollReveal";
 
 function getVisibleCount() {
   if (typeof window === "undefined") return 4;
@@ -73,7 +74,7 @@ export default function Blog({
           {showViewAll && (
             <Link
               href={data.button.href}
-              className="inline-flex min-h-12 shrink-0 items-center gap-2 self-start rounded-full bg-[#12477f] px-6 py-3 text-base font-bold text-white transition hover:bg-[#0c345e] sm:self-auto"
+              className="inline-flex min-h-12 shrink-0 items-center gap-2 self-start rounded-full  px-6 py-3 text-base font-bold bg-orange-500 text-white shadow-lg shadow-orange-500/25 hover:bg-orange-600 sm:self-auto"
             >
               {data.button.label}<FiArrowRight aria-hidden="true" />
             </Link>
@@ -89,9 +90,12 @@ export default function Blog({
               : "flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth pb-2 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
           }
         >
-          {posts.map((post) => (
-            <article
+          {posts.map((post, index) => (
+            <ScrollReveal
+              as="article"
               key={post.id}
+              variant="up"
+              delay={(index % 4) * 0.1}
               className={
                 isGrid
                   ? "w-full shrink-0 snap-start sm:w-auto sm:shrink"
@@ -132,7 +136,7 @@ export default function Blog({
                   </div>
                 </Link>
               </div>
-            </article>
+            </ScrollReveal>
           ))}
         </div>
 

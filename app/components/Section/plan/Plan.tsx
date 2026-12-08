@@ -9,6 +9,7 @@ import type { IconType } from "react-icons";
 import { site } from "@/data";
 import BreadcrumbBanner from "../../common/BreadcrumbBanner";
 import SectionHeading from "../../common/SectionHeading";
+import ScrollReveal from "../../common/ScrollReveal";
 
 const planIcons: Record<string, IconType> = {
   tool: FiTool,
@@ -39,12 +40,15 @@ export default function PricePlan() {
 
           {/* 3-Tier Cards: Hovering any card applies the centered featured navy & orange design */}
           <div className="mt-12 grid grid-cols-1 items-stretch gap-7 lg:grid-cols-3 lg:gap-8">
-            {data.plans.map((plan) => {
+            {data.plans.map((plan, index) => {
               const Icon = planIcons[plan.iconName] ?? FiShield;
 
               return (
-                <article
+                <ScrollReveal
+                  as="article"
                   key={plan.id}
+                  variant="up"
+                  delay={index * 0.12}
                   className="group relative flex flex-col justify-between overflow-hidden rounded-[26px] border border-slate-200/85 bg-white p-7 text-[#111827] shadow-[0_14px_35px_-14px_rgba(18,53,93,0.1)] transition-all duration-300 ease-out hover:-translate-y-2 hover:border-[#123663] hover:bg-gradient-to-br hover:from-[#0a274c] hover:via-[#072040] hover:to-[#051830] hover:text-white hover:shadow-[0_26px_60px_-15px_rgba(7,32,64,0.55)] sm:p-8"
                 >
                   {/* Top Accent Strip (Sky -> Orange on Hover) */}
@@ -99,9 +103,12 @@ export default function PricePlan() {
 
                     {/* Features List */}
                     <ul className="mt-7 space-y-3 border-t border-slate-100 pt-6 transition-colors duration-300 group-hover:border-white/10">
-                      {plan.features.map((feature) => (
-                        <li
+                      {plan.features.map((feature, featureIndex) => (
+                        <ScrollReveal
+                          as="li"
                           key={feature}
+                          variant="up"
+                          delay={featureIndex * 0.05}
                           className="flex items-start gap-2.5 text-sm leading-5 text-slate-700 transition-colors duration-300 group-hover:text-blue-50/95"
                         >
                           <FiCheck
@@ -110,11 +117,11 @@ export default function PricePlan() {
                             className="mt-0.5 shrink-0 text-orange-500 transition-colors duration-300 group-hover:text-orange-400"
                           />
                           <span>{feature}</span>
-                        </li>
+                        </ScrollReveal>
                       ))}
                     </ul>
                   </div>
-                </article>
+                </ScrollReveal>
               );
             })}
           </div>

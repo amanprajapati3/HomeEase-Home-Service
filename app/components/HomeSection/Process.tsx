@@ -12,6 +12,7 @@ import {
 import type { IconType } from "react-icons";
 import { site } from "../../../data";
 import SectionHeading from "../common/SectionHeading";
+import ScrollReveal from "../common/ScrollReveal";
 
 const stepIcons: Record<string, IconType> = {
   calendar: FiCalendar,
@@ -26,8 +27,9 @@ export default function Process() {
   return (
     <section id="how-it-works" className="scroll-mt-24 bg-white py-12 sm:py-16">
       <div className="mx-auto grid max-w-7xl gap-10 rounded-[2rem] bg-[#edf4ff] px-6 py-10 sm:px-10 sm:py-12 lg:grid-cols-[0.85fr_1.5fr] lg:items-center lg:px-12 lg:py-14">
-        <div>
+        <ScrollReveal variant="left">
           <SectionHeading
+            animate={false}
             badge={data.badge}
             title={
               <>
@@ -44,13 +46,13 @@ export default function Process() {
             {data.button.label}
             <FiArrowRight aria-hidden="true" />
           </Link>
-        </div>
+        </ScrollReveal>
 
         <ol className="grid grid-cols-2 gap-x-4 gap-y-10 sm:grid-cols-4 sm:gap-6">
           {data.steps.map((step, index) => {
             const Icon = stepIcons[step.iconName] ?? FiCheckCircle;
             return (
-              <li key={step.id} className="relative flex flex-col items-center text-center">
+              <ScrollReveal as="li" key={step.id} variant="up" delay={index * 0.12} className="relative flex flex-col items-center text-center">
                 <div className="relative mb-5">
                   <span className="absolute -right-2 -top-2 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-orange-500 text-base font-extrabold text-white shadow-md ring-4 ring-[#edf4ff]">
                     {step.number}
@@ -79,7 +81,7 @@ export default function Process() {
                     <FiArrowRight size={22} className="-ml-1" />
                   </motion.span>
                 )}
-              </li>
+              </ScrollReveal>
             );
           })}
         </ol>

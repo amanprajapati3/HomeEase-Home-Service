@@ -15,6 +15,7 @@ import type { IconType } from "react-icons";
 import { site } from "@/data";
 import type { HomeServiceEnquiryPageData } from "@/data";
 import SectionHeading from "../../common/SectionHeading";
+import ScrollReveal from "../../common/ScrollReveal";
 
 const highlightIcons: Record<string, IconType> = {
   clock: FiClock,
@@ -62,8 +63,9 @@ export default function Enquiry({ data = site.enquiryPage }: EnquiryProps) {
   return (
     <section className="bg-[#f7f9fd] py-10 md:py-14">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-[0.95fr_1.05fr] lg:gap-14 lg:px-10">
-        <div>
+        <ScrollReveal variant="left">
           <SectionHeading
+            animate={false}
             badge={data.badge}
             title={
               <>
@@ -75,21 +77,20 @@ export default function Enquiry({ data = site.enquiryPage }: EnquiryProps) {
           />
 
           <div className="mt-8 space-y-4">
-            {data.highlights.map((item) => {
+            {data.highlights.map((item, index) => {
               const Icon = highlightIcons[item.iconName] ?? FiCheckCircle;
               return (
-                <div
-                  key={item.title}
-                  className="flex items-start gap-4 rounded-2xl border border-slate-100 bg-white p-4 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-blue-100 hover:shadow-md"
-                >
-                  <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-orange-50 text-orange-500">
-                    <Icon aria-hidden="true" size={24} />
-                  </span>
-                  <div>
-                    <p className="text-base font-bold text-[#12355d]">{item.title}</p>
-                    <p className="mt-1 text-sm leading-6 text-slate-600">{item.description}</p>
+                <ScrollReveal key={item.title} variant="up" delay={index * 0.08}>
+                  <div className="flex items-start gap-4 rounded-2xl border border-slate-100 bg-white p-4 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-blue-100 hover:shadow-md">
+                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-orange-50 text-orange-500">
+                      <Icon aria-hidden="true" size={24} />
+                    </span>
+                    <div>
+                      <p className="text-base font-bold text-[#12355d]">{item.title}</p>
+                      <p className="mt-1 text-sm leading-6 text-slate-600">{item.description}</p>
+                    </div>
                   </div>
-                </div>
+                </ScrollReveal>
               );
             })}
           </div>
@@ -100,10 +101,10 @@ export default function Enquiry({ data = site.enquiryPage }: EnquiryProps) {
             </p>
             <p className="mt-2 text-xl font-bold leading-8">{data.helpCard.title}</p>
             <div className="mt-5 space-y-3">
-              {contact.contactItems.map((item) => {
+              {contact.contactItems.map((item, index) => {
                 const Icon = contactIcons[item.iconName] ?? FiMapPin;
                 return (
-                  <div key={item.iconName} className="flex items-start gap-3">
+                  <ScrollReveal key={item.iconName} variant="up" delay={index * 0.06} className="flex items-start gap-3">
                     <span className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10 text-orange-300">
                       <Icon aria-hidden="true" size={18} />
                     </span>
@@ -115,14 +116,14 @@ export default function Enquiry({ data = site.enquiryPage }: EnquiryProps) {
                         {item.values.join(", ")}
                       </p>
                     </div>
-                  </div>
+                  </ScrollReveal>
                 );
               })}
             </div>
           </div>
-        </div>
+        </ScrollReveal>
 
-        <div className="rounded-[2rem] border border-slate-100 bg-white p-5 shadow-xl shadow-blue-950/5 sm:p-8">
+        <ScrollReveal variant="right" className="rounded-[2rem] border border-slate-100 bg-white p-5 shadow-xl shadow-blue-950/5 sm:p-8">
           <p className="text-sm font-bold uppercase tracking-[0.18em] text-orange-500">
             {data.form.eyebrow}
           </p>
@@ -261,7 +262,7 @@ export default function Enquiry({ data = site.enquiryPage }: EnquiryProps) {
 
             <p className="text-xs leading-5 text-slate-500">{data.form.note}</p>
           </form>
-        </div>
+        </ScrollReveal>
       </div>
     </section>
   );

@@ -3,6 +3,7 @@ import { FiArrowRight, FiMail, FiMapPin, FiPhone } from "react-icons/fi";
 import type { IconType } from "react-icons";
 import { site } from "../../../data";
 import SectionHeading from "../common/SectionHeading";
+import ScrollReveal from "../common/ScrollReveal";
 
 const contactIcons: Record<string, IconType> = {
   phone: FiPhone,
@@ -17,38 +18,38 @@ export default function Contact() {
   return (
     <section id="contact" className="scroll-mt-24 bg-[#edf4ff] py-16 sm:py-20">
       <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 sm:px-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14 lg:px-10">
-        <div>
+        <ScrollReveal variant="left">
           <SectionHeading
+            animate={false}
             badge={data.badge}
             title={<>{data.title.normal} <span className="text-orange-500">{data.title.highlighted}</span></>}
             description={data.description}
           />
           <div className="mt-8 space-y-5">
-            {data.contactItems.map((item) => {
+            {data.contactItems.map((item, index) => {
               const Icon = contactIcons[item.iconName] ?? FiMapPin;
               return (
-                <div
-                  key={item.iconName}
-                  className="group flex items-start gap-4 rounded-2xl border border-transparent p-3 transition-all duration-300 hover:-translate-y-1 hover:border-blue-100 hover:bg-white/70 hover:shadow-lg hover:shadow-blue-950/5"
-                >
-                  <span className="relative flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white text-[#12477f] shadow-md ring-1 ring-blue-100 transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-105 group-hover:bg-[#12477f] group-hover:text-white group-hover:shadow-lg group-hover:shadow-[#12477f]/25">
-                    <Icon aria-hidden="true" size={26} className="transition-transform duration-300 group-hover:scale-110" />
-                    <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full bg-orange-500 opacity-0 transition-all duration-300 group-hover:opacity-100" aria-hidden="true" />
-                  </span>
-                  <div className="min-w-0 pt-0.5">
-                    <p className="text-xs font-bold uppercase tracking-[0.18em] text-orange-500 transition-colors duration-300 group-hover:text-orange-600">
-                      {item.iconTitle}
-                    </p>
-                    <p className="mt-1 text-base font-semibold leading-7 text-[#173c69] transition-colors duration-300 group-hover:text-[#12477f] sm:text-lg">
-                      {item.values.join(", ")}
-                    </p>
+                <ScrollReveal key={item.iconName} variant="up" delay={index * 0.1}>
+                  <div className="group flex items-start gap-4 rounded-2xl border border-transparent p-3 transition-all duration-300 hover:-translate-y-1 hover:border-blue-100 hover:bg-white/70 hover:shadow-lg hover:shadow-blue-950/5">
+                    <span className="relative flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white text-[#12477f] shadow-md ring-1 ring-blue-100 transition-all duration-300 group-hover:-translate-y-1 group-hover:scale-105 group-hover:bg-[#12477f] group-hover:text-white group-hover:shadow-lg group-hover:shadow-[#12477f]/25">
+                      <Icon aria-hidden="true" size={26} className="transition-transform duration-300 group-hover:scale-110" />
+                      <span className="absolute -right-1 -top-1 h-3 w-3 rounded-full bg-orange-500 opacity-0 transition-all duration-300 group-hover:opacity-100" aria-hidden="true" />
+                    </span>
+                    <div className="min-w-0 pt-0.5">
+                      <p className="text-xs font-bold uppercase tracking-[0.18em] text-orange-500 transition-colors duration-300 group-hover:text-orange-600">
+                        {item.iconTitle}
+                      </p>
+                      <p className="mt-1 text-base font-semibold leading-7 text-[#173c69] transition-colors duration-300 group-hover:text-[#12477f] sm:text-lg">
+                        {item.values.join(", ")}
+                      </p>
+                    </div>
                   </div>
-                </div>
+                </ScrollReveal>
               );
             })}
           </div>
-        </div>
-        <div className="relative min-h-[440px] overflow-hidden rounded-[2rem] p-5 sm:p-8 lg:p-10">
+        </ScrollReveal>
+        <ScrollReveal variant="right" delay={0.1} className="relative min-h-[440px] overflow-hidden rounded-[2rem] p-5 sm:p-8 lg:p-10">
           <Image
             src={data.sideImage}
             alt="A welcoming modern home"
@@ -115,7 +116,7 @@ export default function Contact() {
               </button>
             </form>
           </div>
-        </div>
+        </ScrollReveal>
       </div>
     </section>
   );

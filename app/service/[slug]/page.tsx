@@ -6,6 +6,7 @@ import { FiArrowRight, FiCheckCircle } from "react-icons/fi";
 import { site } from "@/data";
 import BreadcrumbBanner from "@/app/components/common/BreadcrumbBanner";
 import Process from "@/app/components/HomeSection/Process";
+import ScrollReveal from "@/app/components/common/ScrollReveal";
 
 type ServicePageProps = {
   params: Promise<{ slug: string }>;
@@ -57,7 +58,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
       <main className="bg-white pt-8 md:pt-12">
         <section className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:px-10">
-          <div className="relative mx-auto w-full max-w-[560px] pb-9 pr-8 sm:pb-10 sm:pr-10">
+          <ScrollReveal variant="left" className="relative mx-auto w-full max-w-[560px] pb-9 pr-8 sm:pb-10 sm:pr-10">
             <div className="relative aspect-[1.08] overflow-hidden rounded-[1.75rem] bg-[#edf4ff] shadow-[0_20px_50px_-25px_rgba(18,53,93,0.3)] sm:rounded-[2rem]">
               <Image
                 src={detail.mainImage}
@@ -87,9 +88,9 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                 className="object-contain"
               />
             </div>
-          </div>
+          </ScrollReveal>
 
-          <div className="max-w-2xl">
+          <ScrollReveal variant="right" delay={0.1} className="max-w-2xl">
             <span className="inline-flex rounded-full border border-blue-100 bg-[#f1f6ff] px-3 py-1.5 text-xs font-bold text-[#12477f]">
               {detail.badge}
             </span>
@@ -102,9 +103,12 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
             </p>
 
             <ul className="mt-5 space-y-2.5">
-              {detail.features.map((feature) => (
-                <li
+              {detail.features.map((feature, index) => (
+                <ScrollReveal
+                  as="li"
                   key={feature}
+                  variant="up"
+                  delay={index * 0.06}
                   className="flex items-center gap-2.5 text-sm font-semibold text-[#173c69] sm:text-base"
                 >
                   <FiCheckCircle
@@ -113,7 +117,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
                     size={19}
                   />
                   {feature}
-                </li>
+                </ScrollReveal>
               ))}
             </ul>
 
@@ -124,7 +128,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
               {detail.button.label}
               <FiArrowRight aria-hidden="true" />
             </Link>
-          </div>
+          </ScrollReveal>
         </section>
       </main>
       <Process/>

@@ -7,6 +7,7 @@ import { FaFacebookF, FaLinkedinIn, FaWhatsapp } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { site } from "@/data";
 import BreadcrumbBanner from "@/app/components/common/BreadcrumbBanner";
+import ScrollReveal from "@/app/components/common/ScrollReveal";
 
 type BlogPageProps = {
   params: Promise<{ slug: string }>;
@@ -66,32 +67,34 @@ export default async function BlogDetailPage({ params }: BlogPageProps) {
       <main className="bg-white py-8 sm:py-10 lg:py-12">
         <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-5 sm:px-8 lg:grid-cols-[minmax(0,1fr)_300px] lg:gap-10 lg:px-10">
           <article className="min-w-0">
-            <div className="mb-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold text-slate-500">
-              <span className="inline-flex items-center gap-2">
-                <FiUser aria-hidden="true" className="text-[#12477f]" />
-                By {post.author}
-              </span>
-              <span>{detail.publishedAt}</span>
-              <span className="inline-flex items-center gap-2">
-                <FiClock aria-hidden="true" className="text-[#12477f]" />
-                {post.readTime}
-              </span>
-            </div>
+            <ScrollReveal variant="up">
+              <div className="mb-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold text-slate-500">
+                <span className="inline-flex items-center gap-2">
+                  <FiUser aria-hidden="true" className="text-[#12477f]" />
+                  By {post.author}
+                </span>
+                <span>{detail.publishedAt}</span>
+                <span className="inline-flex items-center gap-2">
+                  <FiClock aria-hidden="true" className="text-[#12477f]" />
+                  {post.readTime}
+                </span>
+              </div>
 
-            <h2 className="mb-6 max-w-3xl text-2xl font-extrabold leading-tight text-[#12355d] sm:text-3xl">
-              {highlightedIndex >= 0 ? (
-                <>
-                  {post.title.slice(0, highlightedIndex)}
-                  <span className="text-orange-500">
-                    {post.title.slice(highlightedIndex)}
-                  </span>
-                </>
-              ) : (
-                post.title
-              )}
-            </h2>
+              <h2 className="mb-6 max-w-3xl text-2xl font-extrabold leading-tight text-[#12355d] sm:text-3xl">
+                {highlightedIndex >= 0 ? (
+                  <>
+                    {post.title.slice(0, highlightedIndex)}
+                    <span className="text-orange-500">
+                      {post.title.slice(highlightedIndex)}
+                    </span>
+                  </>
+                ) : (
+                  post.title
+                )}
+              </h2>
+            </ScrollReveal>
 
-            <div className="relative mb-7 aspect-[1.75] overflow-hidden rounded-2xl bg-[#edf4ff] shadow-sm sm:rounded-3xl">
+            <ScrollReveal variant="scale" delay={0.05} className="relative mb-7 aspect-[1.75] overflow-hidden rounded-2xl bg-[#edf4ff] shadow-sm sm:rounded-3xl">
               <Image
                 src={post.image}
                 alt={detail.imageAlt}
@@ -100,13 +103,15 @@ export default async function BlogDetailPage({ params }: BlogPageProps) {
                 sizes="(max-width: 1024px) 100vw, 780px"
                 className="object-cover"
               />
-            </div>
+            </ScrollReveal>
 
             <div className="space-y-7">
               {detail.sections.map((section, index) => (
-                <section
+                <ScrollReveal
+                  as="section"
                   key={section.heading}
                   id={`section-${index + 1}`}
+                  variant="up"
                   className="scroll-mt-24"
                 >
                   <h2 className="text-xl font-extrabold leading-snug text-[#12355d] sm:text-2xl">
@@ -115,21 +120,21 @@ export default async function BlogDetailPage({ params }: BlogPageProps) {
                   <p className="mt-2 leading-7 text-slate-600">{section.content}</p>
                   <ol className="mt-4 space-y-3">
                     {section.items.map((item, itemIndex) => (
-                      <li key={item} className="flex items-start gap-3">
+                      <ScrollReveal as="li" key={item} variant="up" delay={itemIndex * 0.05} className="flex items-start gap-3">
                         <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#e8f1ff] text-sm font-extrabold text-[#12477f]">
                           {itemIndex + 1}
                         </span>
                         <span className="pt-0.5 text-sm leading-6 text-slate-700 sm:text-base">
                           {item}
                         </span>
-                      </li>
+                      </ScrollReveal>
                     ))}
                   </ol>
-                </section>
+                </ScrollReveal>
               ))}
             </div>
 
-            <div className="relative isolate mt-9 overflow-hidden rounded-2xl border border-blue-100 bg-[#edf4ff] p-6 shadow-sm sm:rounded-3xl sm:p-8">
+            <ScrollReveal variant="up" className="relative isolate mt-9 overflow-hidden rounded-2xl border border-blue-100 bg-[#edf4ff] p-6 shadow-sm sm:rounded-3xl sm:p-8">
               <Image
                 src={site.ctaBanner.bgImageUrl}
                 alt=""
@@ -156,7 +161,7 @@ export default async function BlogDetailPage({ params }: BlogPageProps) {
                   <FiArrowRight aria-hidden="true" />
                 </Link>
               </div>
-            </div>
+            </ScrollReveal>
 
             <div className="mt-8">
               <div className="flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 pt-6">
@@ -206,7 +211,7 @@ export default async function BlogDetailPage({ params }: BlogPageProps) {
           </article>
 
           <aside className="space-y-7">
-            <section className="rounded-2xl border border-blue-100 bg-white p-5 shadow-[0_12px_30px_-18px_rgba(18,53,93,0.25)] sm:p-6">
+            <ScrollReveal as="section" variant="right" className="rounded-2xl border border-blue-100 bg-white p-5 shadow-[0_12px_30px_-18px_rgba(18,53,93,0.25)] sm:p-6">
               <h2 className="text-lg font-extrabold text-[#12355d]">
                 {detail.tableOfContentsLabel}
               </h2>
@@ -223,40 +228,41 @@ export default async function BlogDetailPage({ params }: BlogPageProps) {
                   </li>
                 ))}
               </ol>
-            </section>
+            </ScrollReveal>
 
-            <section className="rounded-2xl border border-slate-100 bg-white p-5 shadow-sm sm:p-6">
+            <ScrollReveal as="section" variant="right" delay={0.1} className="rounded-2xl border border-slate-100 bg-white p-5 shadow-sm sm:p-6">
               <h2 className="border-b border-orange-200 pb-3 text-lg font-extrabold text-[#12355d]">
                 {detail.relatedArticlesLabel}
               </h2>
               <div className="mt-4 space-y-4">
-                {relatedPosts.map((related) => (
-                  <Link
-                    key={related.id}
-                    href={`/blog/${related.slug.split("/").pop()}`}
-                    className="group flex items-center gap-3"
-                  >
-                    <div className="relative h-16 w-20 shrink-0 overflow-hidden rounded-xl bg-[#edf4ff]">
-                      <Image
-                        src={related.image}
-                        alt=""
-                        fill
-                        sizes="80px"
-                        className="object-cover transition-transform duration-300 group-hover:scale-105"
-                      />
-                    </div>
-                    <span className="min-w-0">
-                      <span className="block text-sm font-bold leading-5 text-[#173c69] transition-colors group-hover:text-orange-600">
-                        {related.title}
+                {relatedPosts.map((related, index) => (
+                  <ScrollReveal key={related.id} variant="up" delay={index * 0.06}>
+                    <Link
+                      href={`/blog/${related.slug.split("/").pop()}`}
+                      className="group flex items-center gap-3"
+                    >
+                      <div className="relative h-16 w-20 shrink-0 overflow-hidden rounded-xl bg-[#edf4ff]">
+                        <Image
+                          src={related.image}
+                          alt=""
+                          fill
+                          sizes="80px"
+                          className="object-cover transition-transform duration-300 group-hover:scale-105"
+                        />
+                      </div>
+                      <span className="min-w-0">
+                        <span className="block text-sm font-bold leading-5 text-[#173c69] transition-colors group-hover:text-orange-600">
+                          {related.title}
+                        </span>
+                        <span className="mt-1 block text-xs text-slate-500">
+                          {related.date}
+                        </span>
                       </span>
-                      <span className="mt-1 block text-xs text-slate-500">
-                        {related.date}
-                      </span>
-                    </span>
-                  </Link>
+                    </Link>
+                  </ScrollReveal>
                 ))}
               </div>
-            </section>
+            </ScrollReveal>
           </aside>
         </div>
       </main>

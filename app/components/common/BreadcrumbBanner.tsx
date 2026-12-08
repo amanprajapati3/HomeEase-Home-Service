@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FiChevronRight, FiHome } from "react-icons/fi";
+import ScrollReveal from "./ScrollReveal";
 
 type BreadcrumbItem = {
   label: string;
@@ -41,7 +42,7 @@ export default function BreadcrumbBanner({ breadcrumb }: BreadcrumbBannerProps) 
       <div className="absolute inset-0 -z-0 bg-gradient-to-b from-white/10 via-transparent to-[#d8e8ff]/10" />
 
       <div className="relative z-10 mx-auto flex min-h-[340px] max-w-7xl items-center px-5 py-10 sm:px-8 sm:py-12 md:min-h-[385px] lg:px-10">
-        <div className="max-w-4xl">
+        <ScrollReveal variant="up" className="max-w-4xl">
 
           <h1 className="max-w-4xl text-4xl font-bold leading-[1.08] tracking-tight text-[#12355d] sm:text-5xl md:text-6xl">
             {hasHighlightedTitle ? (
@@ -87,7 +88,7 @@ export default function BreadcrumbBanner({ breadcrumb }: BreadcrumbBannerProps) 
               </li>
             </ol>
           </nav>
-        </div>
+        </ScrollReveal>
       </div>
     </section>
   );

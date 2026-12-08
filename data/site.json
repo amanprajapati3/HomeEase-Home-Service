@@ -46,6 +46,139 @@
                 "component": "HomeServiceContactSection1"
               }
             ]
+          },
+          "about": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "About", "component": "HomeServiceAboutPage1" },
+              { "key": "MissionVision", "component": "HomeServiceMissionVision1" },
+              { "key": "CtaBanner", "component": "HomeServiceCtaBanner1" }
+            ]
+          },
+          "choose": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Choose", "component": "HomeServiceChooseUs1" },
+              { "key": "CtaBanner", "component": "HomeServiceCtaBanner1" }
+            ]
+          },
+          "mission": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "MissionVision", "component": "HomeServiceMissionVision1" },
+              { "key": "CtaBanner", "component": "HomeServiceCtaBanner1" }
+            ]
+          },
+          "contact": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Contact", "component": "HomeServiceContactSection1" }
+            ]
+          },
+          "service": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Service", "component": "HomeServiceService1" },
+              { "key": "CtaBanner", "component": "HomeServiceCtaBanner1" }
+            ]
+          },
+          "service-details": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Service", "component": "HomeServiceService1" },
+              { "key": "HowWeWork", "component": "HomeServiceHowWeWork1" }
+            ]
+          },
+          "blog": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Blog", "component": "HomeServiceBlog1" },
+              { "key": "CtaBanner", "component": "HomeServiceCtaBanner1" }
+            ]
+          },
+          "blog-details": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Blog", "component": "HomeServiceBlog1" }
+            ]
+          },
+          "team": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Team", "component": "HomeServiceTeam1" }
+            ]
+          },
+          "team-details": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Team", "component": "HomeServiceTeam1" }
+            ]
+          },
+          "pricing": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "PricePlan", "component": "HomeServicePricePlan1" }
+            ]
+          },
+          "gallery": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Gallery", "component": "HomeServiceGallery1" }
+            ]
+          },
+          "testimonial": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Testimonial", "component": "HomeServiceTestimonial1" },
+              { "key": "CtaBanner", "component": "HomeServiceCtaBanner1" }
+            ]
+          },
+          "faq": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Faq", "component": "HomeServiceFaqSection1" },
+              { "key": "CtaBanner", "component": "HomeServiceCtaBanner1" }
+            ]
+          },
+          "enquiry": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Enquiry", "component": "HomeServiceEnquiryPage1" },
+              { "key": "CtaBanner", "component": "HomeServiceCtaBanner1" }
+            ]
+          },
+          "thank": {
+            "components": [
+              { "key": "ThankYou", "component": "HomeServiceThankYouPage1" }
+            ]
+          },
+          "terms": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Legal", "component": "HomeServiceLegalPage1" },
+              { "key": "CtaBanner", "component": "HomeServiceCtaBanner1" }
+            ]
+          },
+          "privacy": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Legal", "component": "HomeServiceLegalPage1" },
+              { "key": "CtaBanner", "component": "HomeServiceCtaBanner1" }
+            ]
+          },
+          "refund-policy": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Legal", "component": "HomeServiceLegalPage1" },
+              { "key": "CtaBanner", "component": "HomeServiceCtaBanner1" }
+            ]
+          },
+          "disclaimer": {
+            "components": [
+              { "key": "PageBanner", "component": "BannerPage" },
+              { "key": "Legal", "component": "HomeServiceLegalPage1" },
+              { "key": "CtaBanner", "component": "HomeServiceCtaBanner1" }
+            ]
           }
         }
       }
@@ -58,7 +191,7 @@
               "siteName": "HomeEase",
               "tagline": "Service at Your Doorstep",
               "logo": {
-                "light": "/logo-trimmed.png"
+                "light": "/logo.png"
               },
               "ctaButton": {
                 "label": "Contact Us",
@@ -115,7 +248,7 @@
       "Footer": {
         "variants": {
           "HomeServiceFooter1": {
-            "logoImage": "/whitelogo-trimmed.png",
+            "logoImage": "/whitelogo.png",
             "tagline": "Service at Your Doorstep",
             "desc": "Professional home services you can trust. Quality work, competitive prices.",
             "socialLinks": [
@@ -223,7 +356,7 @@
               "placeholder": "Your Email Address",
               "buttonLabel": "Subscribe"
             },
-            "copyright": "Â© 2024 HomeEase. All rights reserved.",
+            "copyright": "© 2024 HomeEase. All rights reserved.",
             "poweredBy": {
               "label": "Lestow",
               "href": "https://www.lestow.com"
@@ -1248,10 +1381,10 @@
               },
               {
                 "id": 3,
-                "name": "Ananya Iyer",
+                "name": "Anna Iyer",
                 "role": "Gurugram",
                 "image": "/people/testimonial-2.webp",
-                "quote": "Booked a deep cleaning and appliance checkupâ€”the team was polite, thorough, and left everything spotless.",
+                "quote": "Booked a deep cleaning and appliance checkup the team was polite, thorough, and left everything spotless.",
                 "rating": 5
               },
               {
@@ -1390,21 +1523,21 @@
                 "iconName": "phone",
                 "iconTitle": "Phone",
                 "values": [
-                  "+91 98765 43210"
+                  "+1 0000 0000"
                 ]
               },
               {
                 "iconName": "mail",
                 "iconTitle": "Email",
                 "values": [
-                  "info@homeease.com"
+                  "info@xyz.com"
                 ]
               },
               {
                 "iconName": "map-pin",
                 "iconTitle": "Address",
                 "values": [
-                  "123 Service Road, New Delhi - 110001"
+                  "123 Travel Street, New York, USA"
                 ]
               }
             ],
@@ -1456,7 +1589,7 @@
             "commitmentLabel": "HomeEase commitment",
             "questionTitle": "Have a question about this policy?",
             "questionDescription": "Contact our team and we'll be happy to help.",
-            "email": "info@homeease.com",
+            "email": "info@xyz.com",
             "contactCta": {
               "label": "Contact Us",
               "href": "/contact-us"
@@ -1851,7 +1984,7 @@
                 "socials": [
                   {
                     "platform": "phone",
-                    "href": "tel:+919876543210"
+                    "href": "tel:+1 0000 0000"
                   },
                   {
                     "platform": "facebook",
@@ -1859,7 +1992,7 @@
                   },
                   {
                     "platform": "email",
-                    "href": "mailto:rajesh@homeease.com"
+                    "href": "mailto:info@xyz.com"
                   }
                 ]
               },
@@ -1874,7 +2007,7 @@
                 "socials": [
                   {
                     "platform": "phone",
-                    "href": "tel:+919876543211"
+                    "href": "tel:++1 0000 0000"
                   },
                   {
                     "platform": "facebook",
@@ -1897,7 +2030,7 @@
                 "socials": [
                   {
                     "platform": "phone",
-                    "href": "tel:+919876543212"
+                    "href": "tel:+1 0000 0000"
                   },
                   {
                     "platform": "facebook",
@@ -1905,7 +2038,7 @@
                   },
                   {
                     "platform": "email",
-                    "href": "mailto:vikram@homeease.com"
+                    "href": "mailto:info@xyz.com"
                   }
                 ]
               },
@@ -1920,7 +2053,7 @@
                 "socials": [
                   {
                     "platform": "phone",
-                    "href": "tel:+919876543213"
+                    "href": "tel:+1 0000 0000"
                   },
                   {
                     "platform": "facebook",
@@ -1943,7 +2076,7 @@
                 "socials": [
                   {
                     "platform": "phone",
-                    "href": "tel:+919876543214"
+                    "href": "tel:+1 0000 0000"
                   },
                   {
                     "platform": "facebook",
@@ -1966,7 +2099,7 @@
                 "socials": [
                   {
                     "platform": "phone",
-                    "href": "tel:+919876543215"
+                    "href": "tel:+1 0000 0000"
                   },
                   {
                     "platform": "facebook",
@@ -1974,7 +2107,7 @@
                   },
                   {
                     "platform": "email",
-                    "href": "mailto:marcus@homeease.com"
+                    "href": "mailto:info@xyz.com"
                   }
                 ]
               }
