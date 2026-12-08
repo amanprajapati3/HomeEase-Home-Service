@@ -1,0 +1,2159 @@
+{
+  "HomeServiceIndustries": {
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Header": "HomeServiceHeader1",
+          "Footer": "HomeServiceFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "Banner",
+                "component": "HomeServiceBanner1"
+              },
+              {
+                "key": "AboutPage",
+                "component": "HomeServiceAboutPage1"
+              },
+              {
+                "key": "Service",
+                "component": "HomeServiceService1"
+              },
+              {
+                "key": "HowWeWork",
+                "component": "HomeServiceHowWeWork1"
+              },
+              {
+                "key": "Blog",
+                "component": "HomeServiceBlog1"
+              },
+              {
+                "key": "Testimonial",
+                "component": "HomeServiceTestimonial1"
+              },
+              {
+                "key": "FaqSection",
+                "component": "HomeServiceFaqSection1"
+              },
+              {
+                "key": "CtaBanner",
+                "component": "HomeServiceCtaBanner1"
+              },
+              {
+                "key": "ContactSection",
+                "component": "HomeServiceContactSection1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "Header": {
+        "variants": {
+          "HomeServiceHeader1": {
+            "site": {
+              "siteName": "HomeEase",
+              "tagline": "Service at Your Doorstep",
+              "logo": {
+                "light": "/logo-trimmed.png"
+              },
+              "ctaButton": {
+                "label": "Contact Us",
+                "href": "/contact-us"
+              }
+            },
+            "nav": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "About",
+                "href": "#",
+                "children": [
+                  {
+                    "label": "About Us",
+                    "href": "/about-us"
+                  },
+                  {
+                    "label": "Why Choose Us",
+                    "href": "/choose"
+                  },
+                  {
+                    "label": "Mission & Vision",
+                    "href": "/mission"
+                  }
+                ]
+              },
+              {
+                "label": "Services",
+                "href": "/service"
+              },
+              {
+                "label": "Blog",
+                "href": "/blog"
+              },
+              {
+                "label": "Pricing",
+                "href": "/pricing"
+              },
+              {
+                "label": "Gallery",
+                "href": "/gallery"
+              },
+              {
+                "label": "FAQ",
+                "href": "/faq"
+              }
+            ]
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "HomeServiceFooter1": {
+            "logoImage": "/whitelogo-trimmed.png",
+            "tagline": "Service at Your Doorstep",
+            "desc": "Professional home services you can trust. Quality work, competitive prices.",
+            "socialLinks": [
+              {
+                "label": "facebook",
+                "href": "https://www.facebook.com/"
+              },
+              {
+                "label": "instagram",
+                "href": "https://www.instagram.com/"
+              },
+              {
+                "label": "linkedin",
+                "href": "https://www.linkedin.com/"
+              },
+              {
+                "label": "youtube",
+                "href": "https://www.youtube.com/"
+              }
+            ],
+            "columns": [
+              {
+                "title": "Quick Links",
+                "links": [
+                  {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  {
+                    "label": "Testimonial",
+                    "href": "/testimonial"
+                  },
+                  {
+                    "label": "Gallery",
+                    "href": "/gallery"
+                  },
+                  {
+                    "label": "Enquiry",
+                    "href": "/enquiry"
+                  },
+                  {
+                    "label": "Team",
+                    "href": "/team"
+                  },
+                  {
+                    "label": "Thank you",
+                    "href": "/thank-you"
+                  }
+                ]
+              },
+              {
+                "title": "Services",
+                "links": [
+                  {
+                    "label": "AC Services",
+                    "href": "/service/ac-services"
+                  },
+                  {
+                    "label": "Plumbing Services",
+                    "href": "/service/plumbing-services"
+                  },
+                  {
+                    "label": "Electrical Services",
+                    "href": "/service/electrical-services"
+                  },
+                  {
+                    "label": "Cleaning Services",
+                    "href": "/service/cleaning-services"
+                  },
+                  {
+                    "label": "Painting Services",
+                    "href": "/service/painting-services"
+                  },
+                  {
+                    "label": "Carpentry Services",
+                    "href": "/service/carpentry-services"
+                  }
+                ]
+              },
+              {
+                "title": "Legal",
+                "links": [
+                  {
+                    "label": "Privacy Policy",
+                    "href": "/privacy-policy"
+                  },
+                  {
+                    "label": "Disclaimer",
+                    "href": "/disclaimer"
+                  },
+                  {
+                    "label": "Refund Policy",
+                    "href": "/refund"
+                  },
+                  {
+                    "label": "Terms & Conditions",
+                    "href": "/terms"
+                  }
+                ]
+              }
+            ],
+            "newsletter": {
+              "title": "Subscribe to our Newsletter",
+              "desc": "Get the latest updates and offers.",
+              "placeholder": "Your Email Address",
+              "buttonLabel": "Subscribe"
+            },
+            "copyright": "Â© 2024 HomeEase. All rights reserved.",
+            "poweredBy": {
+              "label": "Lestow",
+              "href": "https://www.lestow.com"
+            }
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "HomeServiceBanner1": [
+            {
+              "badge": "Trusted Home Services",
+              "title": "Your Home,",
+              "highlightedTitle": "Our Priority",
+              "desc": "Professional home services at your doorstep. Fast, reliable and affordable.",
+              "buttons": [
+                {
+                  "label": "Book a Service",
+                  "href": "/contact-us",
+                  "variant": "primary",
+                  "icon": "arrow-right"
+                },
+                {
+                  "label": "Explore Services",
+                  "href": "/service",
+                  "variant": "secondary",
+                  "icon": "play"
+                }
+              ],
+              "bgImageUrl": "/img6.jpg",
+              "socialProof": {
+                "avatarImages": [
+                  "/people/testimonial-1.webp",
+                  "/people/testimonial-2.webp",
+                  "/people/testimonial-3.webp",
+                  "/people/testimonial-4.webp"
+                ],
+                "ratingBadge": "80k+",
+                "label": "Happy Customers"
+              }
+            }
+          ]
+        }
+      },
+      "AboutPage": {
+        "variants": {
+          "HomeServiceAboutPage1": {
+            "breadcrumb": {
+              "title": "About Us",
+              "current": "About Us",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "highlightedText": "Us",
+              "backgroundImage": "/img14.jpg"
+            },
+            "subTitle": "About Us",
+            "title": "Your Trusted Home Service",
+            "highlightedTitle": "Partner",
+            "desc": "At HomeEase, we provide professional and reliable home maintenance services to make your life easier. From repairs to regular maintenance, we've got you covered.",
+            "values": [
+              {
+                "id": "trusted",
+                "iconName": "shield-check",
+                "title": "Trusted",
+                "highlightedTitle": "Service"
+              },
+              {
+                "id": "on-time",
+                "iconName": "clock",
+                "title": "On-Time",
+                "highlightedTitle": "Guarantee"
+              },
+              {
+                "id": "experts",
+                "iconName": "users",
+                "title": "Expert",
+                "highlightedTitle": "Team"
+              },
+              {
+                "id": "care",
+                "iconName": "heart",
+                "title": "Customer",
+                "highlightedTitle": "First"
+              }
+            ],
+            "sideImages": {
+              "mainLeft": "/img1.jpg",
+              "subRight": "/img2.jpg"
+            },
+            "badge": {
+              "number": "10",
+              "suffix": "+",
+              "label": "Years Experience",
+              "iconName": "shield-check"
+            },
+            "button": {
+              "label": "Read More",
+              "href": "/about-us"
+            }
+          }
+        }
+      },
+      "ChooseUs": {
+        "variants": {
+          "HomeServiceChooseUs1": {
+            "breadcrumb": {
+              "title": "Why Choose Us",
+              "current": "Why Choose Us",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "highlightedText": "Choose Us",
+              "backgroundImage": "/img14.jpg"
+            },
+            "badge": "WHY CHOOSE US",
+            "title": {
+              "normal": "Why Homeowners",
+              "highlighted": "Trust Us"
+            },
+            "description": "We don't just repair ACs - we ensure comfort, reliability, and long-term performance for your home or office.",
+            "serviceImage": "/img4.jpg",
+            "serviceImageAlt": "HomeEase technician repairing an air conditioning unit",
+            "personImage": "/whychooseus.png",
+            "personImageAlt": "HomeEase technician giving a thumbs-up",
+            "features": [
+              {
+                "id": "certified-experts",
+                "iconName": "award",
+                "title": "Certified Experts",
+                "description": "Skilled technicians with verified certifications."
+              },
+              {
+                "id": "quick-response",
+                "iconName": "clock",
+                "title": "Quick Response",
+                "description": "Fast doorstep service delivered within a few hours."
+              },
+              {
+                "id": "advanced-tools",
+                "iconName": "tool",
+                "title": "Advanced Tools",
+                "description": "Modern diagnostic tools ensure accurate, fast repairs."
+              },
+              {
+                "id": "affordable-pricing",
+                "iconName": "dollar-sign",
+                "title": "Affordable Pricing",
+                "description": "Transparent pricing with no hidden charges."
+              }
+            ]
+          }
+        }
+      },
+      "MissionVision": {
+        "variants": {
+          "HomeServiceMissionVision1": {
+            "breadcrumb": {
+              "title": "Our Mission & Vision",
+              "current": "Mission & Vision",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "backgroundImage": "/img14.jpg"
+            },
+            "badge": "What Drives HomeEase",
+            "title": {
+              "normal": "Our, Mission",
+              "highlighted": "& Visions"
+            },
+            "cards": [
+              {
+                "id": "mission",
+                "number": "01",
+                "theme": "light",
+                "iconName": "compass",
+                "label": "Our Mission",
+                "title": "Dependable Home Care Without the Hassle",
+                "description": "Delivering prompt, transparent, and certified doorstep home services that earn lasting trust in every household.",
+                "points": [
+                  "Dependable home care without the hassle",
+                  "Customer-first service and clear communication",
+                  "Trained, background-verified technicians"
+                ]
+              },
+              {
+                "id": "vision",
+                "number": "02",
+                "theme": "dark",
+                "iconName": "eye",
+                "label": "Our Vision",
+                "title": "The Most Trusted Name in Everyday Home Living",
+                "description": "At HomeEase, we aim to set the benchmark for reliable home maintenance and preventive care across every neighborhood.",
+                "points": [
+                  "Trusted partner for everyday home living",
+                  "Proactive maintenance for lasting comfort",
+                  "Consistent quality across every home service"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Service": {
+        "variants": {
+          "HomeServiceService1": {
+            "badge": "Our Services",
+            "title": {
+              "normal": "Comprehensive",
+              "highlighted": "Home Services"
+            },
+            "description": "From AC repair to deep cleaning, we offer a wide range of services for your home.",
+            "services": [
+              {
+                "id": "ac-services",
+                "slug": "ac-services",
+                "href": "/service/ac-services",
+                "label": "Details",
+                "desc": "Expert AC installation, repair and maintenance for cool, comfortable living.",
+                "image": "/img5.jpg",
+                "iconName": "air-conditioner",
+                "title": "AC Services"
+              },
+              {
+                "id": "plumbing-services",
+                "slug": "plumbing-services",
+                "href": "/service/plumbing-services",
+                "label": "Details",
+                "desc": "Fast, reliable plumbing fixes from leaks to full pipe installations.",
+                "image": "/img6.jpg",
+                "iconName": "faucet",
+                "title": "Plumbing Services"
+              },
+              {
+                "id": "electrical-services",
+                "slug": "electrical-services",
+                "href": "/service/electrical-services",
+                "label": "Details",
+                "desc": "Safe electrical repairs, wiring and fittings by certified professionals.",
+                "image": "/img4.jpg",
+                "iconName": "plug",
+                "title": "Electrical Services"
+              },
+              {
+                "id": "cleaning-services",
+                "slug": "cleaning-services",
+                "href": "/service/cleaning-services",
+                "label": "Details",
+                "desc": "Deep home cleaning that leaves every corner fresh and spotless.",
+                "image": "/img8.jpg",
+                "iconName": "spray-bottle",
+                "title": "Cleaning Services"
+              },
+              {
+                "id": "painting-services",
+                "slug": "painting-services",
+                "href": "/service/painting-services",
+                "label": "Details",
+                "desc": "Smooth, lasting paint finishes that refresh and protect your home.",
+                "image": "/img9.jpg",
+                "iconName": "paint-roller",
+                "title": "Painting Services"
+              },
+              {
+                "id": "carpentry-services",
+                "slug": "carpentry-services",
+                "href": "/service/carpentry-services",
+                "label": "Details",
+                "desc": "Custom woodwork and repairs crafted with precision and care.",
+                "image": "/img2.jpg",
+                "iconName": "tools",
+                "title": "Carpentry Services"
+              },
+              {
+                "id": "appliance-repair",
+                "slug": "appliance-repair",
+                "href": "/service/appliance-repair",
+                "label": "Details",
+                "desc": "Quick, dependable repairs to keep your home appliances running smoothly.",
+                "image": "/img1.jpg",
+                "iconName": "wrench",
+                "title": "Appliance Repair"
+              },
+              {
+                "id": "pest-control",
+                "slug": "pest-control",
+                "href": "/service/pest-control",
+                "label": "Details",
+                "desc": "Safe, effective pest control treatments to keep your home healthy and protected.",
+                "image": "/img3.jpg",
+                "iconName": "shield",
+                "title": "Pest Control"
+              }
+            ],
+            "serviceDetails": [
+              {
+                "slug": "ac-services",
+                "badge": "About This Service",
+                "title": {
+                  "normal": "Professional AC Services at",
+                  "highlighted": "Your Doorstep"
+                },
+                "description": "From quick repairs to complete installation, our experienced technicians provide reliable and efficient air conditioning care for every home.",
+                "features": [
+                  "AC Repair",
+                  "AC Installation",
+                  "AC Maintenance"
+                ],
+                "yearsExpertise": "15+",
+                "yearsLabel": "Years Expertise",
+                "mainImage": "/img4.jpg",
+                "mainImageAlt": "HomeEase technician servicing a wall-mounted air conditioner",
+                "technicianImage": "/whychooseus.png",
+                "technicianImageAlt": "HomeEase home-service technician",
+                "button": {
+                  "label": "Book a Service",
+                  "href": "/enquiry"
+                }
+              },
+              {
+                "slug": "plumbing-services",
+                "badge": "About This Service",
+                "title": {
+                  "normal": "Reliable Plumbing Care for",
+                  "highlighted": "Your Home"
+                },
+                "description": "From dripping taps to new fixture installations, our plumbers help keep your water flowing safely and reliably.",
+                "features": [
+                  "Leak Detection and Repair",
+                  "Drain and Pipe Services",
+                  "Fixture Installation"
+                ],
+                "yearsExpertise": "15+",
+                "yearsLabel": "Years Expertise",
+                "mainImage": "/img6.jpg",
+                "mainImageAlt": "HomeEase plumbing technician working in a home",
+                "technicianImage": "/whychooseus.png",
+                "technicianImageAlt": "HomeEase home-service technician",
+                "button": {
+                  "label": "Book a Service",
+                  "href": "/enquiry"
+                }
+              },
+              {
+                "slug": "electrical-services",
+                "badge": "About This Service",
+                "title": {
+                  "normal": "Safe Electrical Services for",
+                  "highlighted": "Every Home"
+                },
+                "description": "Our qualified electricians handle household repairs and installations with care, clear communication, and a focus on safety.",
+                "features": [
+                  "Electrical Repairs",
+                  "Wiring and Fittings",
+                  "Safety Inspections"
+                ],
+                "yearsExpertise": "15+",
+                "yearsLabel": "Years Expertise",
+                "mainImage": "/img4.jpg",
+                "mainImageAlt": "HomeEase technician inspecting a home electrical system",
+                "technicianImage": "/whychooseus.png",
+                "technicianImageAlt": "HomeEase home-service technician",
+                "button": {
+                  "label": "Book a Service",
+                  "href": "/enquiry"
+                }
+              },
+              {
+                "slug": "cleaning-services",
+                "badge": "About This Service",
+                "title": {
+                  "normal": "Professional Home Cleaning,",
+                  "highlighted": "Made Simple"
+                },
+                "description": "Enjoy a fresher home with dependable cleaning support tailored to your rooms, schedule, and everyday needs.",
+                "features": [
+                  "Deep Home Cleaning",
+                  "Kitchen and Bathroom Care",
+                  "Scheduled Cleaning Visits"
+                ],
+                "yearsExpertise": "15+",
+                "yearsLabel": "Years Expertise",
+                "mainImage": "/img8.jpg",
+                "mainImageAlt": "HomeEase professional cleaning a home interior",
+                "technicianImage": "/whychooseus.png",
+                "technicianImageAlt": "HomeEase home-service technician",
+                "button": {
+                  "label": "Book a Service",
+                  "href": "/enquiry"
+                }
+              },
+              {
+                "slug": "painting-services",
+                "badge": "About This Service",
+                "title": {
+                  "normal": "Expert Painting Services for",
+                  "highlighted": "Your Space"
+                },
+                "description": "Refresh and protect your home with careful surface preparation and smooth, lasting paint finishes.",
+                "features": [
+                  "Interior Painting",
+                  "Surface Preparation",
+                  "Repairs and Finishing"
+                ],
+                "yearsExpertise": "15+",
+                "yearsLabel": "Years Expertise",
+                "mainImage": "/img9.jpg",
+                "mainImageAlt": "HomeEase painter refreshing a home interior",
+                "technicianImage": "/whychooseus.png",
+                "technicianImageAlt": "HomeEase home-service technician",
+                "button": {
+                  "label": "Book a Service",
+                  "href": "/enquiry"
+                }
+              },
+              {
+                "slug": "carpentry-services",
+                "badge": "About This Service",
+                "title": {
+                  "normal": "Skilled Carpentry for",
+                  "highlighted": "Every Room"
+                },
+                "description": "Get thoughtful woodwork, repairs, and finishing from experienced professionals who care about the details.",
+                "features": [
+                  "Furniture and Wood Repairs",
+                  "Custom Carpentry",
+                  "Finishing and Fittings"
+                ],
+                "yearsExpertise": "15+",
+                "yearsLabel": "Years Expertise",
+                "mainImage": "/img2.jpg",
+                "mainImageAlt": "HomeEase carpenter completing a home repair",
+                "technicianImage": "/whychooseus.png",
+                "technicianImageAlt": "HomeEase home-service technician",
+                "button": {
+                  "label": "Book a Service",
+                  "href": "/enquiry"
+                }
+              },
+              {
+                "slug": "appliance-repair",
+                "badge": "About This Service",
+                "title": {
+                  "normal": "Trusted Appliance Repair at",
+                  "highlighted": "Your Doorstep"
+                },
+                "description": "Restore the everyday appliances your home depends on with convenient diagnosis and dependable repairs.",
+                "features": [
+                  "Appliance Diagnosis",
+                  "Home Appliance Repairs",
+                  "Maintenance and Safety Checks"
+                ],
+                "yearsExpertise": "15+",
+                "yearsLabel": "Years Expertise",
+                "mainImage": "/img1.jpg",
+                "mainImageAlt": "HomeEase technician repairing a household appliance",
+                "technicianImage": "/whychooseus.png",
+                "technicianImageAlt": "HomeEase home-service technician",
+                "button": {
+                  "label": "Book a Service",
+                  "href": "/enquiry"
+                }
+              },
+              {
+                "slug": "pest-control",
+                "badge": "About This Service",
+                "title": {
+                  "normal": "Thoughtful Pest Protection for",
+                  "highlighted": "Your Home"
+                },
+                "description": "Protect your living spaces with a careful assessment and targeted pest-control solutions for your home.",
+                "features": [
+                  "Home Pest Assessment",
+                  "Targeted Treatments",
+                  "Prevention Advice"
+                ],
+                "yearsExpertise": "15+",
+                "yearsLabel": "Years Expertise",
+                "mainImage": "/img3.jpg",
+                "mainImageAlt": "HomeEase professional carrying out a home inspection",
+                "technicianImage": "/whychooseus.png",
+                "technicianImageAlt": "HomeEase home-service technician",
+                "button": {
+                  "label": "Book a Service",
+                  "href": "/enquiry"
+                }
+              }
+            ],
+            "button": {
+              "label": "View All Services",
+              "href": "/service"
+            }
+          }
+        }
+      },
+      "HowWeWork": {
+        "variants": {
+          "HomeServiceHowWeWork1": {
+            "badge": "How It Works",
+            "title": {
+              "normal": "Get Your Service in",
+              "highlighted": "4 Easy Steps"
+            },
+            "desc": "Book, track and enjoy professional service at your convenience.",
+            "button": {
+              "label": "Book Now",
+              "href": "/contact-us"
+            },
+            "steps": [
+              {
+                "id": 1,
+                "number": "1",
+                "iconName": "calendar",
+                "title": "Book Your Service"
+              },
+              {
+                "id": 2,
+                "number": "2",
+                "iconName": "clock",
+                "title": "Select Appointment"
+              },
+              {
+                "id": 3,
+                "number": "3",
+                "iconName": "user",
+                "title": "Our Expert Visits"
+              },
+              {
+                "id": 4,
+                "number": "4",
+                "iconName": "check-circle",
+                "title": "Service Completed"
+              }
+            ]
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "HomeServiceBlog1": {
+            "badge": "Latest Blog",
+            "title": {
+              "normal": "Home Care Tips",
+              "highlighted": "& Insights"
+            },
+            "description": "Discover helpful tips, maintenance advice and more.",
+            "button": {
+              "label": "View All Blogs",
+              "href": "/blog"
+            },
+            "posts": [
+              {
+                "id": 1,
+                "slug": "blogs/5-ac-maintenance-tips-for-every-home",
+                "image": "/img12.jpg",
+                "date": "12 Nov",
+                "title": "5 AC Maintenance Tips for Every Home",
+                "excerpt": "Simple habits to keep your AC efficient, clean, and ready for every season.",
+                "author": "Admin",
+                "readTime": "3 min read"
+              },
+              {
+                "id": 2,
+                "slug": "blogs/deep-cleaning-checklist-for-your-home",
+                "image": "/img8.jpg",
+                "date": "08 Nov",
+                "title": "Deep Cleaning Checklist for Your Home",
+                "excerpt": "A room-by-room checklist to make deep cleaning faster and more effective.",
+                "author": "Admin",
+                "readTime": "4 min read"
+              },
+              {
+                "id": 3,
+                "slug": "blogs/choosing-the-right-paint-for-your-home",
+                "image": "/img9.jpg",
+                "date": "05 Nov",
+                "title": "Choosing the Right Paint for Your Home",
+                "excerpt": "Pick the right colors and finishes to refresh your space with confidence.",
+                "author": "Admin",
+                "readTime": "3 min read"
+              },
+              {
+                "id": 4,
+                "slug": "blogs/signs-your-plumbing-needs-attention",
+                "image": "/img6.jpg",
+                "date": "02 Nov",
+                "title": "Signs Your Plumbing Needs Attention",
+                "excerpt": "Spot leaks, slow drains, and pressure issues before they become costly repairs.",
+                "author": "Admin",
+                "readTime": "4 min read"
+              },
+              {
+                "id": 5,
+                "slug": "blogs/electrical-safety-tips-for-families",
+                "image": "/img4.jpg",
+                "date": "29 Oct",
+                "title": "Electrical Safety Tips for Families",
+                "excerpt": "Practical safety checks to protect your home from common electrical hazards.",
+                "author": "Admin",
+                "readTime": "3 min read"
+              },
+              {
+                "id": 6,
+                "slug": "blogs/how-to-prepare-your-home-for-painting",
+                "image": "/img10.jpg",
+                "date": "25 Oct",
+                "title": "How to Prepare Your Home for Painting",
+                "excerpt": "Prep steps that help painters deliver a smoother, longer-lasting finish.",
+                "author": "Admin",
+                "readTime": "5 min read"
+              },
+              {
+                "id": 7,
+                "slug": "blogs/smart-ways-to-maintain-wooden-furniture",
+                "image": "/img2.jpg",
+                "date": "21 Oct",
+                "title": "Smart Ways to Maintain Wooden Furniture",
+                "excerpt": "Easy care routines to preserve shine, strength, and beauty in woodwork.",
+                "author": "Admin",
+                "readTime": "3 min read"
+              },
+              {
+                "id": 8,
+                "slug": "blogs/when-to-book-appliance-repair-service",
+                "image": "/img1.jpg",
+                "date": "18 Oct",
+                "title": "When to Book Appliance Repair Service",
+                "excerpt": "Know the warning signs that mean it?s time to call a repair professional.",
+                "author": "Admin",
+                "readTime": "4 min read"
+              }
+            ],
+            "blogDetails": [
+              {
+                "slug": "blogs/5-ac-maintenance-tips-for-every-home",
+                "highlightedText": "Every Home",
+                "publishedAt": "Nov 12, 2024",
+                "imageAlt": "Modern home with air conditioning",
+                "tableOfContentsLabel": "Table of Contents",
+                "relatedArticlesLabel": "Related Articles",
+                "shareLabel": "Share This Article",
+                "sections": [
+                  {
+                    "heading": "Clean or replace your AC filters",
+                    "content": "A clean filter helps your air conditioner move air freely, cool evenly, and use less energy.",
+                    "items": [
+                      "Check the filter every month during periods of frequent use.",
+                      "Wash reusable filters and let them dry fully before reinstalling.",
+                      "Replace disposable filters when they look dusty or blocked."
+                    ]
+                  },
+                  {
+                    "heading": "Keep the outdoor unit clear",
+                    "content": "Your outdoor condenser needs room to release heat. A little seasonal care can prevent unnecessary strain.",
+                    "items": [
+                      "Trim plants and keep leaves at least two feet from the unit.",
+                      "Gently rinse dust from the exterior coil with the power switched off.",
+                      "Keep the unit level and make sure its air vents are not blocked."
+                    ]
+                  },
+                  {
+                    "heading": "Book a professional tune-up",
+                    "content": "A trained technician can spot wear early and check parts that are not easy to inspect yourself.",
+                    "items": [
+                      "Schedule service before the hottest part of the year.",
+                      "Ask for checks on refrigerant, electrical connections, and drainage.",
+                      "Call promptly if cooling drops, noises increase, or water appears indoors."
+                    ]
+                  }
+                ],
+                "professionalHelp": {
+                  "title": "Need Professional AC Help?",
+                  "description": "Book a visit with a trusted HomeEase technician today.",
+                  "buttonLabel": "Book a Service",
+                  "href": "/enquiry"
+                }
+              },
+              {
+                "slug": "blogs/deep-cleaning-checklist-for-your-home",
+                "highlightedText": "Your Home",
+                "publishedAt": "Nov 08, 2024",
+                "imageAlt": "A freshly cleaned home interior",
+                "tableOfContentsLabel": "Deep-Cleaning Checklist",
+                "relatedArticlesLabel": "Related Articles",
+                "shareLabel": "Share This Article",
+                "sections": [
+                  {
+                    "heading": "Start with a simple plan",
+                    "content": "Working room by room keeps a deep clean manageable and helps you avoid cleaning the same area twice.",
+                    "items": [
+                      "Gather cloths, a vacuum, a mop, and suitable surface cleaners.",
+                      "Start high and work down so dust lands on areas you have not cleaned yet.",
+                      "Open windows when practical and follow product safety instructions."
+                    ]
+                  },
+                  {
+                    "heading": "Refresh kitchens and bathrooms",
+                    "content": "These high-use spaces benefit from a careful clean of fixtures, touch points, and areas often missed in a quick tidy.",
+                    "items": [
+                      "Wipe cabinet fronts, handles, counters, and appliance exteriors.",
+                      "Scrub sinks, taps, shower screens, and grout with surface-safe products.",
+                      "Wash bath mats and replace old sponges or heavily worn cloths."
+                    ]
+                  },
+                  {
+                    "heading": "Finish the living areas",
+                    "content": "A few thoughtful finishing tasks can make the whole home feel noticeably fresher.",
+                    "items": [
+                      "Dust shelves, lampshades, skirting boards, and window ledges.",
+                      "Vacuum upholstery and under movable furniture.",
+                      "Clean interior glass and mop hard floors as the final step."
+                    ]
+                  }
+                ],
+                "professionalHelp": {
+                  "title": "Want a Spotless Home?",
+                  "description": "Let our home-care team take the hard work off your list.",
+                  "buttonLabel": "Book a Cleaning",
+                  "href": "/enquiry"
+                }
+              },
+              {
+                "slug": "blogs/choosing-the-right-paint-for-your-home",
+                "highlightedText": "Your Home",
+                "publishedAt": "Nov 05, 2024",
+                "imageAlt": "Freshly painted home walls",
+                "tableOfContentsLabel": "A Better Paint Plan",
+                "relatedArticlesLabel": "Related Articles",
+                "shareLabel": "Share This Article",
+                "sections": [
+                  {
+                    "heading": "Choose a finish for the room",
+                    "content": "The right finish balances the look you want with how much cleaning and everyday wear a wall will face.",
+                    "items": [
+                      "Use matte finishes to soften the look of low-traffic living spaces.",
+                      "Choose washable eggshell or satin for busy hallways and family rooms.",
+                      "Consider moisture-resistant finishes for kitchens and bathrooms."
+                    ]
+                  },
+                  {
+                    "heading": "Test colors in your own light",
+                    "content": "Paint samples can look very different as daylight and indoor lighting change through the day.",
+                    "items": [
+                      "Try sample patches on more than one wall.",
+                      "Check the color in morning, afternoon, and evening light.",
+                      "Coordinate with fixed items such as flooring and countertops."
+                    ]
+                  },
+                  {
+                    "heading": "Prepare before painting",
+                    "content": "Careful preparation is just as important as selecting a quality paint.",
+                    "items": [
+                      "Clean the surface and repair holes or cracks.",
+                      "Protect floors, furniture, and fixtures before opening paint.",
+                      "Use primer where the surface or paint manufacturer recommends it."
+                    ]
+                  }
+                ],
+                "professionalHelp": {
+                  "title": "Ready to Refresh Your Walls?",
+                  "description": "Our painting professionals can help you get a smooth, lasting finish.",
+                  "buttonLabel": "Find a Painter",
+                  "href": "/enquiry"
+                }
+              },
+              {
+                "slug": "blogs/signs-your-plumbing-needs-attention",
+                "highlightedText": "Needs Attention",
+                "publishedAt": "Nov 02, 2024",
+                "imageAlt": "Plumbing fixtures being inspected",
+                "tableOfContentsLabel": "What to Look For",
+                "relatedArticlesLabel": "Related Articles",
+                "shareLabel": "Share This Article",
+                "sections": [
+                  {
+                    "heading": "Look for leaks and water stains",
+                    "content": "Small leaks can damage cabinets and walls long before a puddle becomes obvious.",
+                    "items": [
+                      "Check beneath sinks and around visible pipe connections.",
+                      "Look for damp patches, peeling paint, or unexplained musty smells.",
+                      "Turn off the supply and arrange help if a leak is active."
+                    ]
+                  },
+                  {
+                    "heading": "Notice changes in drainage",
+                    "content": "Slow drains and recurring blockages can indicate a developing problem in the plumbing system.",
+                    "items": [
+                      "Pay attention to gurgling sounds or unpleasant drain odors.",
+                      "Avoid pouring grease or unsuitable materials down the drain.",
+                      "Get recurring clogs checked instead of repeatedly using harsh chemicals."
+                    ]
+                  },
+                  {
+                    "heading": "Check water pressure and fixtures",
+                    "content": "A sudden change in pressure or a fixture that keeps dripping deserves a closer look.",
+                    "items": [
+                      "Compare pressure at multiple taps to help identify the affected area.",
+                      "Listen for running water when taps and appliances are off.",
+                      "Contact a plumber if the issue persists or worsens."
+                    ]
+                  }
+                ],
+                "professionalHelp": {
+                  "title": "Plumbing Problem at Home?",
+                  "description": "Get a qualified professional to diagnose it before it grows.",
+                  "buttonLabel": "Book a Plumber",
+                  "href": "/enquiry"
+                }
+              },
+              {
+                "slug": "blogs/electrical-safety-tips-for-families",
+                "highlightedText": "for Families",
+                "publishedAt": "Oct 29, 2024",
+                "imageAlt": "Safe electrical fittings in a home",
+                "tableOfContentsLabel": "Family Safety Checklist",
+                "relatedArticlesLabel": "Related Articles",
+                "shareLabel": "Share This Article",
+                "sections": [
+                  {
+                    "heading": "Keep outlets and cords in good condition",
+                    "content": "Damaged electrical equipment can create a serious hazard and should not be ignored.",
+                    "items": [
+                      "Stop using cords with frayed insulation or loose plugs.",
+                      "Keep electrical items away from water and damp surfaces.",
+                      "Use outlet covers where young children can reach sockets."
+                    ]
+                  },
+                  {
+                    "heading": "Use appliances safely",
+                    "content": "Good everyday habits reduce the risk of overheating and accidental damage.",
+                    "items": [
+                      "Follow the appliance instructions and avoid overloading outlets.",
+                      "Unplug small appliances when they are not in use, where appropriate.",
+                      "Keep vents clear and stop using equipment that smells hot or sparks."
+                    ]
+                  },
+                  {
+                    "heading": "Know when to call an electrician",
+                    "content": "Electrical repairs should be handled by a qualified professional, not improvised at home.",
+                    "items": [
+                      "Arrange an inspection for frequently tripping breakers.",
+                      "Get warm outlets, buzzing sounds, or flickering lights checked.",
+                      "Switch off power if safe and seek urgent help for smoke or burning smells."
+                    ]
+                  }
+                ],
+                "professionalHelp": {
+                  "title": "Need an Electrical Safety Check?",
+                  "description": "Book a qualified HomeEase electrician for a careful inspection.",
+                  "buttonLabel": "Book an Electrician",
+                  "href": "/enquiry"
+                }
+              },
+              {
+                "slug": "blogs/how-to-prepare-your-home-for-painting",
+                "highlightedText": "for Painting",
+                "publishedAt": "Oct 25, 2024",
+                "imageAlt": "Home prepared for a painting project",
+                "tableOfContentsLabel": "Preparation Steps",
+                "relatedArticlesLabel": "Related Articles",
+                "shareLabel": "Share This Article",
+                "sections": [
+                  {
+                    "heading": "Clear and protect the room",
+                    "content": "Making space helps painters work safely and protects your belongings from dust and splashes.",
+                    "items": [
+                      "Move smaller furniture out and group larger pieces in the center.",
+                      "Cover floors and furniture with clean protective sheets.",
+                      "Remove wall hangings and protect switches and hardware."
+                    ]
+                  },
+                  {
+                    "heading": "Clean and repair the walls",
+                    "content": "Paint adheres best to a sound, clean surface with loose material removed.",
+                    "items": [
+                      "Dust walls and remove marks with a suitable gentle cleaner.",
+                      "Fill small holes and allow repairs to dry before sanding smooth.",
+                      "Tell your painter about stains, cracks, or signs of moisture."
+                    ]
+                  },
+                  {
+                    "heading": "Plan access and ventilation",
+                    "content": "A little coordination helps the work move smoothly from preparation through drying.",
+                    "items": [
+                      "Keep a clear path to the rooms being painted.",
+                      "Arrange pets and children away from the work area.",
+                      "Follow the paint label and your painter's advice for ventilation and drying."
+                    ]
+                  }
+                ],
+                "professionalHelp": {
+                  "title": "Planning a Painting Project?",
+                  "description": "Our painters can help with preparation and a professional finish.",
+                  "buttonLabel": "Get a Painting Quote",
+                  "href": "/enquiry"
+                }
+              },
+              {
+                "slug": "blogs/smart-ways-to-maintain-wooden-furniture",
+                "highlightedText": "Wooden Furniture",
+                "publishedAt": "Oct 21, 2024",
+                "imageAlt": "Well-maintained wooden furniture",
+                "tableOfContentsLabel": "Wood Care Basics",
+                "relatedArticlesLabel": "Related Articles",
+                "shareLabel": "Share This Article",
+                "sections": [
+                  {
+                    "heading": "Dust with a gentle touch",
+                    "content": "Regular, careful dusting helps keep grit from scratching a furniture finish.",
+                    "items": [
+                      "Use a soft, clean cloth and follow the direction of the grain.",
+                      "Avoid rough pads and abrasive household cleaners.",
+                      "Use only a small amount of suitable wood-care product."
+                    ]
+                  },
+                  {
+                    "heading": "Protect wood from heat and moisture",
+                    "content": "Stable conditions help reduce swelling, fading, and surface marks over time.",
+                    "items": [
+                      "Use coasters beneath drinks and mats under hot dishes.",
+                      "Wipe spills promptly with a dry or lightly damp cloth.",
+                      "Keep furniture away from direct heat and strong prolonged sunlight."
+                    ]
+                  },
+                  {
+                    "heading": "Maintain moving parts and finishes",
+                    "content": "Small checks can keep furniture useful and help you catch wear before it spreads.",
+                    "items": [
+                      "Tighten loose handles or fittings carefully.",
+                      "Use the finish manufacturer's recommended care method.",
+                      "Ask a repair specialist about deep scratches or unstable joints."
+                    ]
+                  }
+                ],
+                "professionalHelp": {
+                  "title": "Furniture Need Some Care?",
+                  "description": "Get help with repairs and finishing from a skilled home-care professional.",
+                  "buttonLabel": "Find a Specialist",
+                  "href": "/enquiry"
+                }
+              },
+              {
+                "slug": "blogs/when-to-book-appliance-repair-service",
+                "highlightedText": "Repair Service",
+                "publishedAt": "Oct 18, 2024",
+                "imageAlt": "Home appliance ready for a service check",
+                "tableOfContentsLabel": "Signs It Is Time to Call",
+                "relatedArticlesLabel": "Related Articles",
+                "shareLabel": "Share This Article",
+                "sections": [
+                  {
+                    "heading": "Performance has changed",
+                    "content": "A sudden drop in performance can be an early sign that an appliance needs attention.",
+                    "items": [
+                      "Notice when a refrigerator no longer holds a steady temperature.",
+                      "Pay attention if a washer leaves clothes unusually wet.",
+                      "Arrange a check if an appliance takes much longer than usual to finish."
+                    ]
+                  },
+                  {
+                    "heading": "Listen for unusual sounds or smells",
+                    "content": "New noises, burning smells, or repeated interruptions should be treated as warning signs.",
+                    "items": [
+                      "Stop using an appliance that sparks, smokes, or smells burnt.",
+                      "Check that the appliance is level and has clear ventilation.",
+                      "Do not remove covers or attempt repairs while it is connected to power."
+                    ]
+                  },
+                  {
+                    "heading": "Arrange repairs early",
+                    "content": "A timely professional assessment can help prevent a small fault from causing more damage.",
+                    "items": [
+                      "Note the model and describe when the issue began.",
+                      "Check the manufacturer's warranty before booking.",
+                      "Choose a qualified technician for electrical or mechanical repairs."
+                    ]
+                  }
+                ],
+                "professionalHelp": {
+                  "title": "Appliance Not Working Right?",
+                  "description": "Book a skilled technician to diagnose the issue safely.",
+                  "buttonLabel": "Book a Repair",
+                  "href": "/enquiry"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Testimonial": {
+        "variants": {
+          "HomeServiceTestimonial1": {
+            "badge": "Testimonials",
+            "title": {
+              "normal": "What Our Customers",
+              "highlighted": "Say About Us"
+            },
+            "description": "Real stories from our happy customers who trust HomeEase for their home services.",
+            "button": {
+              "label": "Read More",
+              "href": "/testimonial"
+            },
+            "testimonialItems": [
+              {
+                "id": 1,
+                "name": "Priya Sharma",
+                "role": "New Delhi",
+                "image": "/people/testimonial-5.webp",
+                "quote": "Excellent service! The technician was professional, arrived on time and fixed our AC perfectly. Highly recommended!",
+                "rating": 5
+              },
+              {
+                "id": 2,
+                "name": "Rahul Verma",
+                "role": "Noida",
+                "image": "/people/testimonial-1.webp",
+                "quote": "Very quick response and transparent pricing. My washing machine was repaired within an hour without any hassle.",
+                "rating": 5
+              },
+              {
+                "id": 3,
+                "name": "Ananya Iyer",
+                "role": "Gurugram",
+                "image": "/people/testimonial-2.webp",
+                "quote": "Booked a deep cleaning and appliance checkupâ€”the team was polite, thorough, and left everything spotless.",
+                "rating": 5
+              },
+              {
+                "id": 4,
+                "name": "Vikram Singh",
+                "role": "Ghaziabad",
+                "image": "/people/testimonial-3.webp",
+                "quote": "The plumber arrived right on time and fixed our leakage issue neatly. Pricing was fair and the service was very professional.",
+                "rating": 5
+              },
+              {
+                "id": 5,
+                "name": "Neha Kapoor",
+                "role": "Faridabad",
+                "image": "/people/testimonial-4.webp",
+                "quote": "Booked an electrician through HomeEase and the experience was smooth from start to finish. Great workmanship and polite staff.",
+                "rating": 5
+              },
+              {
+                "id": 6,
+                "name": "Amit Patel",
+                "role": "Delhi",
+                "image": "/people/testimonial-1.webp",
+                "quote": "Their deep cleaning team did an amazing job. Every corner of the house looked fresh and spotless. Will definitely book again.",
+                "rating": 5
+              },
+              {
+                "id": 7,
+                "name": "Sneha Reddy",
+                "role": "Noida",
+                "image": "/people/testimonial-2.webp",
+                "quote": "Fast, reliable and honest service. The technician explained the issue clearly and completed the AC repair in no time.",
+                "rating": 5
+              },
+              {
+                "id": 8,
+                "name": "Karan Mehta",
+                "role": "Gurugram",
+                "image": "/people/testimonial-5.webp",
+                "quote": "HomeEase has become my go-to for home maintenance. Quality work, on-time visits, and very responsive customer support.",
+                "rating": 5
+              }
+            ]
+          }
+        }
+      },
+      "FaqSection": {
+        "variants": {
+          "HomeServiceFaqSection1": {
+            "badge": "FAQ",
+            "title": {
+              "normal": "Frequently Asked",
+              "highlighted": "Questions"
+            },
+            "description": "Find quick answers to common questions about our services, booking and more.",
+            "button": {
+              "label": "View All FAQs",
+              "href": "/faq"
+            },
+            "faqs": [
+              {
+                "question": "Do you provide emergency services?",
+                "answer": "Yes, we offer same-day and emergency support for urgent home issues. Our team prioritizes safety-critical problems and reaches you as quickly as possible."
+              },
+              {
+                "question": "What are your service charges?",
+                "answer": "Our pricing depends on the service type, scope of work, and any parts required. We share a clear estimate before starting so there are no surprises."
+              },
+              {
+                "question": "Do I get a warranty on services?",
+                "answer": "Absolutely. Most repairs and installations come with a service warranty for your peace of mind. Warranty details are shared on your invoice after the job is completed."
+              },
+              {
+                "question": "How can I book a service?",
+                "answer": "You can book through our website, call us directly, or send a quick enquiry form. Our support team will confirm the slot and assign a verified professional."
+              },
+              {
+                "question": "Are your technicians background verified?",
+                "answer": "Yes, every technician goes through identity checks, skill assessments, and training before joining our team. We only send trusted professionals to your home."
+              },
+              {
+                "question": "Which areas do you currently serve?",
+                "answer": "We currently serve major neighborhoods across the city and nearby areas. You can contact us with your location and we?ll confirm availability right away."
+              },
+              {
+                "question": "Do I need to provide tools or materials?",
+                "answer": "No, our professionals arrive with the necessary tools and standard materials. If a specific part is needed, we?ll inform you and proceed only with your approval."
+              },
+              {
+                "question": "Can I reschedule or cancel my booking?",
+                "answer": "Yes, you can reschedule or cancel with a quick call or message before the appointment time. We?ll help you pick a new slot that fits your schedule."
+              }
+            ],
+            "image": "/img12.jpg"
+          }
+        }
+      },
+      "CtaBanner": {
+        "variants": {
+          "HomeServiceCtaBanner1": {
+            "badge": "Ready to Get Started",
+            "title": {
+              "normal": "Reliable Home Services",
+              "highlighted": "Just a Call Away"
+            },
+            "description": "Book a trusted professional today and enjoy fast, affordable and hassle-free service at your doorstep.",
+            "bgImageUrl": "/img13.jpg",
+            "buttons": [
+              {
+                "label": "Our Services",
+                "href": "/service",
+                "variant": "primary",
+                "icon": "arrow-right"
+              },
+              {
+                "label": "Contact Us",
+                "href": "/contact-us",
+                "variant": "secondary",
+                "icon": "phone"
+              }
+            ]
+          }
+        }
+      },
+      "ContactSection": {
+        "variants": {
+          "HomeServiceContactSection1": {
+            "badge": "Contact Us",
+            "title": {
+              "normal": "Get in Touch",
+              "highlighted": "with Us"
+            },
+            "description": "Have a question or need assistance? Our team is here to help you.",
+            "contactItems": [
+              {
+                "iconName": "phone",
+                "iconTitle": "Phone",
+                "values": [
+                  "+91 98765 43210"
+                ]
+              },
+              {
+                "iconName": "mail",
+                "iconTitle": "Email",
+                "values": [
+                  "info@homeease.com"
+                ]
+              },
+              {
+                "iconName": "map-pin",
+                "iconTitle": "Address",
+                "values": [
+                  "123 Service Road, New Delhi - 110001"
+                ]
+              }
+            ],
+            "button": {
+              "label": "Send Message",
+              "href": "/contact-us"
+            },
+            "sideImage": "/img10.jpg",
+            "form": {
+              "nameLabel": "Your Name",
+              "emailLabel": "Your Email",
+              "serviceLabel": "Select Service",
+              "messageLabel": "Your Message",
+              "serviceOptions": [
+                {
+                  "label": "AC Services",
+                  "value": "ac-services"
+                },
+                {
+                  "label": "Plumbing Services",
+                  "value": "plumbing-services"
+                },
+                {
+                  "label": "Electrical Services",
+                  "value": "electrical-services"
+                },
+                {
+                  "label": "Cleaning Services",
+                  "value": "cleaning-services"
+                },
+                {
+                  "label": "Painting Services",
+                  "value": "painting-services"
+                },
+                {
+                  "label": "Carpentry Services",
+                  "value": "carpentry-services"
+                }
+              ],
+              "submitButtonText": "Send Message"
+            }
+          }
+        }
+      },
+      "LegalPage": {
+        "variants": {
+          "HomeServiceLegalPage1": {
+            "updatedLabel": "Last updated",
+            "commitmentLabel": "HomeEase commitment",
+            "questionTitle": "Have a question about this policy?",
+            "questionDescription": "Contact our team and we'll be happy to help.",
+            "email": "info@homeease.com",
+            "contactCta": {
+              "label": "Contact Us",
+              "href": "/contact-us"
+            },
+            "breadcrumbHome": {
+              "label": "Home",
+              "href": "/"
+            },
+            "backgroundImage": "/img14.jpg",
+            "pages": {
+              "/privacy-policy": {
+                "badge": "Legal",
+                "title": "Privacy",
+                "highlighted": "Policy",
+                "description": "Your privacy matters to us. This policy explains how HomeEase collects, uses, and protects your personal information when you use our home services.",
+                "updated": "December 2026",
+                "points": [
+                  {
+                    "title": "Information We Collect",
+                    "description": "We collect details you provide when booking a service, such as your name, phone number, email address, service address, and service preferences."
+                  },
+                  {
+                    "title": "How We Use Your Information",
+                    "description": "Your information is used to schedule services, confirm bookings, send updates, respond to enquiries, and improve your overall HomeEase experience."
+                  },
+                  {
+                    "title": "Service Provider Sharing",
+                    "description": "We share only the necessary details with assigned technicians and partners so they can deliver the service you requested safely and efficiently."
+                  },
+                  {
+                    "title": "Data Security",
+                    "description": "We use reasonable administrative and technical safeguards to protect your personal data against unauthorized access, loss, or misuse."
+                  },
+                  {
+                    "title": "Cookies & Website Data",
+                    "description": "Our website may use cookies and similar technologies to remember preferences, understand usage, and improve site performance and functionality."
+                  },
+                  {
+                    "title": "Communication Preferences",
+                    "description": "We may contact you about bookings, service reminders, and important updates. You can opt out of promotional messages at any time."
+                  },
+                  {
+                    "title": "Your Rights & Choices",
+                    "description": "You may request access to, correction of, or deletion of your personal information, subject to applicable legal and service requirements."
+                  },
+                  {
+                    "title": "Data Retention",
+                    "description": "We keep your information only as long as needed to provide services, meet legal obligations, resolve disputes, and maintain reliable records."
+                  },
+                  {
+                    "title": "Policy Updates",
+                    "description": "We may update this Privacy Policy from time to time. Any changes will be posted on this page with a revised effective date."
+                  }
+                ]
+              },
+              "/disclaimer": {
+                "badge": "Legal",
+                "title": "Website",
+                "highlighted": "Disclaimer",
+                "description": "The information on this website is provided to help you understand our home services. Please read this disclaimer carefully before using our site or services.",
+                "updated": "December 2026",
+                "points": [
+                  {
+                    "title": "General Information",
+                    "description": "Content on the HomeEase website is provided for general informational purposes and may change without prior notice."
+                  },
+                  {
+                    "title": "Service Availability",
+                    "description": "Service availability, response times, and coverage areas may vary by location, demand, and technician availability."
+                  },
+                  {
+                    "title": "No Professional Guarantee",
+                    "description": "While we strive for accuracy, website content should not be treated as a substitute for a professional on-site assessment of your specific issue."
+                  },
+                  {
+                    "title": "Pricing & Estimates",
+                    "description": "Prices, offers, and estimates shown or communicated are indicative and may vary based on the actual scope of work, materials, and site conditions."
+                  },
+                  {
+                    "title": "Third-Party Links",
+                    "description": "Our website may contain links to third-party websites. HomeEase is not responsible for their content, policies, or practices."
+                  },
+                  {
+                    "title": "Limitation of Liability",
+                    "description": "HomeEase is not liable for indirect, incidental, or consequential damages arising from the use of this website or reliance on its content."
+                  },
+                  {
+                    "title": "Service Outcomes",
+                    "description": "We aim for high-quality workmanship, but outcomes can depend on product condition, existing damage, and factors outside our reasonable control."
+                  },
+                  {
+                    "title": "Images & Illustrations",
+                    "description": "Photos and graphics on the website are for illustrative purposes and may not exactly represent the final service result or materials used."
+                  },
+                  {
+                    "title": "Contact for Clarification",
+                    "description": "If you have questions about any information on this website, please contact our team before booking or relying on the content."
+                  }
+                ]
+              },
+              "/refund": {
+                "badge": "Legal",
+                "title": "Refund",
+                "highlighted": "Policy",
+                "description": "We want you to be satisfied with every HomeEase service. This policy outlines when cancellations, rescheduling, and refunds may apply.",
+                "updated": "December 2026",
+                "points": [
+                  {
+                    "title": "Service Satisfaction",
+                    "description": "If you are not satisfied with a service, please contact us within 24 hours so we can review the issue and offer an appropriate resolution."
+                  },
+                  {
+                    "title": "Cancellation Window",
+                    "description": "Bookings can be cancelled or rescheduled before the technician is dispatched. Late cancellations may attract a nominal visit charge."
+                  },
+                  {
+                    "title": "Eligible Refunds",
+                    "description": "Refunds may be issued for duplicate payments, cancelled prepaid bookings, or services that could not be delivered by HomeEase."
+                  },
+                  {
+                    "title": "Non-Refundable Charges",
+                    "description": "Charges for completed work, used materials, and inspection/visit fees (where applicable) are generally non-refundable once service is delivered."
+                  },
+                  {
+                    "title": "Inspection & Service Fees",
+                    "description": "A visit or inspection fee may apply when a technician has been dispatched and an on-site assessment has been provided, even if you decline the repair."
+                  },
+                  {
+                    "title": "Refund Processing Time",
+                    "description": "Approved refunds are processed to the original payment method within 7-10 business days, depending on your bank or payment provider."
+                  },
+                  {
+                    "title": "Partial Refunds",
+                    "description": "In some cases, partial refunds may be provided when only part of a booking is cancelled or when a partial service adjustment is agreed upon."
+                  },
+                  {
+                    "title": "Disputes & Support",
+                    "description": "For any payment concern, our support team will review booking details, service records, and invoices to reach a fair resolution."
+                  },
+                  {
+                    "title": "Policy Changes",
+                    "description": "HomeEase may update this Refund Policy as needed. The latest version posted on this page will apply to new bookings."
+                  }
+                ]
+              },
+              "/terms": {
+                "badge": "Legal",
+                "title": "Terms &",
+                "highlighted": "Conditions",
+                "description": "By accessing our website or booking a HomeEase service, you agree to the terms below. Please read them carefully.",
+                "updated": "December 2026",
+                "points": [
+                  {
+                    "title": "Acceptance of Terms",
+                    "description": "By using our website or services, you agree to these Terms & Conditions and any policies referenced on this website."
+                  },
+                  {
+                    "title": "Service Bookings",
+                    "description": "Bookings are subject to availability and confirmation. Please provide accurate contact, address, and service details when placing a request."
+                  },
+                  {
+                    "title": "Pricing & Payments",
+                    "description": "You agree to pay the charges communicated for the requested service, including any approved parts or additional work required on-site."
+                  },
+                  {
+                    "title": "Customer Responsibilities",
+                    "description": "Customers should provide safe access to the service area, disclose relevant issues, and secure valuables before the service begins."
+                  },
+                  {
+                    "title": "Rescheduling & Cancellations",
+                    "description": "You may reschedule or cancel a booking as per our scheduling and refund policy. Repeated no-shows may affect future booking priority."
+                  },
+                  {
+                    "title": "Warranty & Service Scope",
+                    "description": "Any service warranty, where applicable, will be communicated on the invoice and covers only the specific work performed by HomeEase."
+                  },
+                  {
+                    "title": "Liability Limitations",
+                    "description": "HomeEase is not responsible for pre-existing damage, hidden defects, or issues caused by misuse, unauthorized repairs, or third-party products."
+                  },
+                  {
+                    "title": "User Conduct",
+                    "description": "You agree not to misuse the website, submit false information, or engage in abusive behavior toward staff or service professionals."
+                  },
+                  {
+                    "title": "Governing Updates",
+                    "description": "HomeEase may revise these terms at any time. Continued use of the website or services after updates means you accept the revised terms."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "EnquiryPage": {
+        "variants": {
+          "HomeServiceEnquiryPage1": {
+            "breadcrumb": {
+              "title": "Service Enquiry",
+              "current": "Enquiry",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "highlightedText": "Enquiry",
+              "backgroundImage": "/img14.jpg"
+            },
+            "badge": "Service Enquiry",
+            "title": {
+              "normal": "Book Trusted",
+              "highlighted": "Home Services"
+            },
+            "description": "Tell us what you need and our team will get back to you with the right expert, a clear estimate, and a convenient time slot.",
+            "highlights": [
+              {
+                "iconName": "clock",
+                "title": "Quick Response",
+                "description": "Our team gets back to you fast with the right service solution."
+              },
+              {
+                "iconName": "shield",
+                "title": "Verified Professionals",
+                "description": "Background-checked, trained experts you can trust in your home."
+              },
+              {
+                "iconName": "check-circle",
+                "title": "Transparent Pricing",
+                "description": "Clear estimates before work begins with no hidden charges."
+              }
+            ],
+            "helpCard": {
+              "eyebrow": "Need Help Right Now?",
+              "title": "Speak with our team for quick service assistance."
+            },
+            "form": {
+              "eyebrow": "Enquiry Form",
+              "title": "Get a Free Service Estimate",
+              "description": "Fill in the details below and we'll schedule the right professional for your home.",
+              "nameLabel": "Full Name",
+              "namePlaceholder": "Your full name",
+              "phoneLabel": "Phone Number",
+              "phonePlaceholder": "Your phone number",
+              "emailLabel": "Email Address",
+              "emailPlaceholder": "you@example.com",
+              "serviceLabel": "Service Required",
+              "servicePlaceholder": "Select a service",
+              "otherServiceLabel": "Other",
+              "addressLabel": "Service Address",
+              "addressPlaceholder": "House no, street, city",
+              "dateLabel": "Preferred Date",
+              "timeLabel": "Preferred Time",
+              "timePlaceholder": "Select a time slot",
+              "timeSlots": [
+                "Morning (9 AM - 12 PM)",
+                "Afternoon (12 PM - 3 PM)",
+                "Evening (3 PM - 6 PM)",
+                "Flexible"
+              ],
+              "messageLabel": "Message / Service Details",
+              "messagePlaceholder": "Tell us about the issue or service you need...",
+              "submitLabel": "Submit Enquiry",
+              "successMessage": "Your email app should open with the enquiry details. If it didn't, please call or email us directly.",
+              "note": "By submitting this form, you agree to be contacted by HomeEase regarding your service enquiry.",
+              "subjectPrefix": "Service Enquiry"
+            }
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "HomeServiceGallery1": {
+            "breadcrumb": {
+              "title": "Our Work Gallery",
+              "current": "Our Work Gallery",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "highlightedText": "Gallery",
+              "backgroundImage": "/img14.jpg"
+            },
+            "badge": "OUR WORK SHOWCASE",
+            "title": {
+              "normal": "Our Work",
+              "highlighted": "Gallery"
+            },
+            "description": "Real moments of certified technicians delivering quality home maintenance and repair at every doorstep.",
+            "categories": [
+              "All Work",
+              "AC & Cooling",
+              "Plumbing",
+              "Electrical",
+              "Deep Cleaning",
+              "Painting & Carpentry"
+            ],
+            "items": [
+              {
+                "id": "ac-installation",
+                "title": "AC Installation & Tune-up",
+                "category": "AC & Cooling",
+                "badge": "AC Services",
+                "image": "/img5.jpg",
+                "alt": "Technician servicing a wall-mounted air conditioner",
+                "span": "featured"
+              },
+              {
+                "id": "kitchen-plumbing",
+                "title": "Kitchen Pipe Leak Fix",
+                "category": "Plumbing",
+                "badge": "Plumbing",
+                "image": "/img6.jpg",
+                "alt": "Plumber inspecting kitchen sink pipes",
+                "span": "standard"
+              },
+              {
+                "id": "carpentry-door",
+                "title": "Carpentry Door Fitting",
+                "category": "Painting & Carpentry",
+                "badge": "Carpentry",
+                "image": "/img2.jpg",
+                "alt": "Carpenter fitting a wooden door frame",
+                "span": "standard"
+              },
+              {
+                "id": "electrical-panel",
+                "title": "Electrical Panel Upgrade",
+                "category": "Electrical",
+                "badge": "Electrical",
+                "image": "/img4.jpg",
+                "alt": "Electrician wiring a home distribution board",
+                "span": "tall"
+              },
+              {
+                "id": "deep-home-cleaning",
+                "title": "Deep Home Cleaning",
+                "category": "Deep Cleaning",
+                "badge": "Deep Cleaning",
+                "image": "/img8.jpg",
+                "alt": "Cleaning specialists sanitizing a living room",
+                "span": "standard"
+              },
+              {
+                "id": "wall-painting",
+                "title": "Interior Wall Painting",
+                "category": "Painting & Carpentry",
+                "badge": "Painting",
+                "image": "/img9.jpg",
+                "alt": "Painter applying a smooth coat to an interior wall",
+                "span": "standard"
+              },
+              {
+                "id": "home-maintenance",
+                "title": "Complete Interior Care",
+                "category": "Deep Cleaning",
+                "badge": "Home Maintenance",
+                "image": "/img10.jpg",
+                "alt": "Clean and tidy modern living room after service",
+                "span": "standard"
+              }
+            ]
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "HomeServiceTeam1": {
+            "breadcrumb": {
+              "title": "Meet Our Experts",
+              "current": "Meet Our Experts",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "highlightedText": "Experts",
+              "backgroundImage": "/img14.jpg"
+            },
+            "badge": "CERTIFIED SPECIALISTS",
+            "title": {
+              "normal": "The People Behind",
+              "highlighted": "Every Service"
+            },
+            "description": "From master technicians to customer support coordinators, our team is vetted, certified, and ready to help.",
+            "members": [
+              {
+                "id": "rajesh-kumar",
+                "slug": "rajesh-kumar",
+                "href": "/team/rajesh-kumar",
+                "name": "Rajesh Kumar",
+                "designation": "Lead AC & HVAC Specialist",
+                "image": "/people/testimonial-1.webp",
+                "alt": "Rajesh Kumar, Lead AC and HVAC Specialist",
+                "socials": [
+                  {
+                    "platform": "phone",
+                    "href": "tel:+919876543210"
+                  },
+                  {
+                    "platform": "facebook",
+                    "href": "https://facebook.com"
+                  },
+                  {
+                    "platform": "email",
+                    "href": "mailto:rajesh@homeease.com"
+                  }
+                ]
+              },
+              {
+                "id": "sarah-fernandes",
+                "slug": "sarah-fernandes",
+                "href": "/team/sarah-fernandes",
+                "name": "Sarah Fernandes",
+                "designation": "Operations & Service Coordinator",
+                "image": "/people/testimonial-2.webp",
+                "alt": "Sarah Fernandes, Operations and Service Coordinator",
+                "socials": [
+                  {
+                    "platform": "phone",
+                    "href": "tel:+919876543211"
+                  },
+                  {
+                    "platform": "facebook",
+                    "href": "https://facebook.com"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://linkedin.com"
+                  }
+                ]
+              },
+              {
+                "id": "vikram-singh",
+                "slug": "vikram-singh",
+                "href": "/team/vikram-singh",
+                "name": "Vikram Singh",
+                "designation": "Master Plumbing Technician",
+                "image": "/people/testimonial-3.webp",
+                "alt": "Vikram Singh, Master Plumbing Technician",
+                "socials": [
+                  {
+                    "platform": "phone",
+                    "href": "tel:+919876543212"
+                  },
+                  {
+                    "platform": "facebook",
+                    "href": "https://facebook.com"
+                  },
+                  {
+                    "platform": "email",
+                    "href": "mailto:vikram@homeease.com"
+                  }
+                ]
+              },
+              {
+                "id": "amit-sharma",
+                "slug": "amit-sharma",
+                "href": "/team/amit-sharma",
+                "name": "Amit Sharma",
+                "designation": "Senior Electrical Engineer",
+                "image": "/people/testimonial-4.webp",
+                "alt": "Amit Sharma, Senior Electrical Engineer",
+                "socials": [
+                  {
+                    "platform": "phone",
+                    "href": "tel:+919876543213"
+                  },
+                  {
+                    "platform": "facebook",
+                    "href": "https://facebook.com"
+                  },
+                  {
+                    "platform": "twitter",
+                    "href": "https://x.com"
+                  }
+                ]
+              },
+              {
+                "id": "neha-kapoor",
+                "slug": "neha-kapoor",
+                "href": "/team/neha-kapoor",
+                "name": "Neha Kapoor",
+                "designation": "Customer Support Lead",
+                "image": "/people/testimonial-5.webp",
+                "alt": "Neha Kapoor, Customer Support Lead",
+                "socials": [
+                  {
+                    "platform": "phone",
+                    "href": "tel:+919876543214"
+                  },
+                  {
+                    "platform": "facebook",
+                    "href": "https://facebook.com"
+                  },
+                  {
+                    "platform": "linkedin",
+                    "href": "https://linkedin.com"
+                  }
+                ]
+              },
+              {
+                "id": "marcus-dsouza",
+                "slug": "marcus-dsouza",
+                "href": "/team/marcus-dsouza",
+                "name": "Marcus D'Souza",
+                "designation": "Carpentry & Finishing Expert",
+                "image": "/people/testimonial-6.webp",
+                "alt": "Marcus D'Souza, Carpentry and Finishing Expert",
+                "socials": [
+                  {
+                    "platform": "phone",
+                    "href": "tel:+919876543215"
+                  },
+                  {
+                    "platform": "facebook",
+                    "href": "https://facebook.com"
+                  },
+                  {
+                    "platform": "email",
+                    "href": "mailto:marcus@homeease.com"
+                  }
+                ]
+              }
+            ],
+            "teamDetails": [
+              {
+                "slug": "rajesh-kumar",
+                "experience": "9 years",
+                "bio": "Rajesh is a lead AC and HVAC specialist who helps homeowners stay comfortable through every season. He is known for careful diagnostics, clear explanations, and dependable repairs.",
+                "specialty": "AC & HVAC",
+                "skills": [
+                  { "name": "Technical Skills", "percentage": 96 },
+                  { "name": "Customer Service", "percentage": 94 },
+                  { "name": "Problem Solving", "percentage": 93 }
+                ]
+              },
+              {
+                "slug": "sarah-fernandes",
+                "experience": "7 years",
+                "bio": "Sarah coordinates home-service visits from the first request through completion. She keeps customers informed, matches each job with the right specialist, and makes sure every detail is followed up.",
+                "specialty": "Service Coordination",
+                "skills": [
+                  { "name": "Technical Skills", "percentage": 88 },
+                  { "name": "Customer Service", "percentage": 98 },
+                  { "name": "Problem Solving", "percentage": 95 }
+                ]
+              },
+              {
+                "slug": "vikram-singh",
+                "experience": "8 years",
+                "bio": "Vikram is a master plumbing technician experienced in everyday repairs, leak detection, and fixture installations. He takes a practical, tidy approach and explains the best options before work begins.",
+                "specialty": "Plumbing",
+                "skills": [
+                  { "name": "Technical Skills", "percentage": 95 },
+                  { "name": "Customer Service", "percentage": 91 },
+                  { "name": "Problem Solving", "percentage": 96 }
+                ]
+              },
+              {
+                "slug": "amit-sharma",
+                "experience": "10 years",
+                "bio": "Amit is a senior electrical engineer focused on safe, reliable electrical work in the home. He supports inspections, troubleshooting, and installations with close attention to detail.",
+                "specialty": "Electrical Services",
+                "skills": [
+                  { "name": "Technical Skills", "percentage": 98 },
+                  { "name": "Customer Service", "percentage": 92 },
+                  { "name": "Problem Solving", "percentage": 97 }
+                ]
+              },
+              {
+                "slug": "neha-kapoor",
+                "experience": "6 years",
+                "bio": "Neha leads customer support and helps homeowners find the right service for their needs. Her thoughtful communication and steady follow-through make the booking process simple.",
+                "specialty": "Customer Support",
+                "skills": [
+                  { "name": "Technical Skills", "percentage": 87 },
+                  { "name": "Customer Service", "percentage": 99 },
+                  { "name": "Problem Solving", "percentage": 94 }
+                ]
+              },
+              {
+                "slug": "marcus-dsouza",
+                "experience": "11 years",
+                "bio": "Marcus brings more than a decade of carpentry and finishing experience to repairs and custom home projects. He takes pride in precise workmanship and durable, clean finishes.",
+                "specialty": "Carpentry & Finishing",
+                "skills": [
+                  { "name": "Technical Skills", "percentage": 97 },
+                  { "name": "Customer Service", "percentage": 93 },
+                  { "name": "Problem Solving", "percentage": 95 }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "PricePlan": {
+        "variants": {
+          "HomeServicePricePlan1": {
+            "breadcrumb": {
+              "title": "Service Pricing Plans",
+              "current": "Service Pricing Plans",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "highlightedText": "Pricing",
+              "backgroundImage": "/img14.jpg"
+            },
+            "badge": "TRANSPARENT PRICING",
+            "title": {
+              "normal": "Simple Plans for",
+              "highlighted": "Every Home"
+            },
+            "description": "Choose the right maintenance plan for your household. Cancel or upgrade anytime.",
+            "plans": [
+              {
+                "id": "essential-care",
+                "name": "Essential Care",
+                "tier": "Standard Tier",
+                "price": "$49",
+                "period": "/ mo",
+                "summary": "Ideal for routine repairs and quick fixes.",
+                "ctaLabel": "Get Started",
+                "ctaHref": "/contact?plan=essential-care",
+                "iconName": "tool",
+                "features": [
+                  "4 service visits per year",
+                  "Up to 2 hours of AC & plumbing maintenance",
+                  "Priority scheduling within 24 hrs",
+                  "10% discount on extra repairs",
+                  "Verified certified technicians",
+                  "Standard phone support"
+                ]
+              },
+              {
+                "id": "homeease-shield",
+                "name": "HomeEase Shield",
+                "tier": "HIGHLIGHTED / FEATURED",
+                "badgeText": "MOST POPULAR",
+                "price": "$99",
+                "period": "/ mo",
+                "summary": "Comprehensive year-round peace of mind.",
+                "ctaLabel": "Choose Plan",
+                "ctaHref": "/contact?plan=homeease-shield",
+                "iconName": "shield",
+                "features": [
+                  "8 service visits per year",
+                  "Includes AC, Plumbing & Electrical maintenance",
+                  "Priority response within 4 hours",
+                  "20% discount on extra services",
+                  "Free annual home safety inspection",
+                  "24/7 dedicated emergency support",
+                  "Parts & labor warranty included"
+                ]
+              },
+              {
+                "id": "complete-home-pro",
+                "name": "Complete Home Pro",
+                "tier": "Premium Tier",
+                "price": "$189",
+                "period": "/ mo",
+                "summary": "All-inclusive coverage for larger homes and estates.",
+                "ctaLabel": "Contact Sales",
+                "ctaHref": "/contact?plan=complete-home-pro",
+                "iconName": "award",
+                "features": [
+                  "Unlimited priority visits",
+                  "Complete home systems coverage (all trades)",
+                  "Guaranteed 2-hour emergency response",
+                  "30% discount on all extra projects",
+                  "Dedicated personal account manager",
+                  "Bi-annual preventative tune-ups",
+                  "Full appliance coverage & warranties",
+                  "Priority VIP booking queue"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "ThankYouPage": {
+        "variants": {
+          "HomeServiceThankYouPage1": {
+            "badge": "Message Received",
+            "title": "Thank You!",
+            "highlighted": "You!",
+            "description": "We've received your request. Our team will get back to you shortly.",
+            "note": "Need urgent help? Call us anytime.",
+            "primaryCta": {
+              "label": "Back to Home",
+              "href": "/"
+            },
+            "secondaryCta": {
+              "label": "Explore Services",
+              "href": "/service"
+            }
+          }
+        }
+      }
+    }
+  }
+}
