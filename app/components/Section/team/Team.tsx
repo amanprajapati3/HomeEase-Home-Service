@@ -123,7 +123,7 @@ export default function Team() {
                   />
 
                   {/* Hidden by default; slides up smoothly over bottom of image on hover */}
-                  <div className="pointer-events-none absolute inset-x-0 bottom-0 flex translate-y-full items-center justify-center gap-3 bg-gradient-to-t from-[#071f3d]/95 via-[#0a2a52]/80 to-transparent px-4 pb-4 pt-10 opacity-0 transition-all duration-300 ease-out group-hover:pointer-events-auto group-hover:translate-y-0 group-hover:opacity-100">
+                  <div className="pointer-events-auto absolute inset-x-0 bottom-0 flex translate-y-0 items-center justify-center gap-3 bg-gradient-to-t from-[#071f3d]/95 via-[#0a2a52]/80 to-transparent px-4 pb-4 pt-10 opacity-100 transition-all duration-300 ease-out md:pointer-events-none md:translate-y-full md:opacity-0 md:group-hover:pointer-events-auto md:group-hover:translate-y-0 md:group-hover:opacity-100">
                     {member.socials.map((social) => {
                       const Icon = socialIcons[social.platform] ?? FiPhone;
                       const isExternal = social.href.startsWith("http");

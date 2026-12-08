@@ -118,7 +118,7 @@ export default function Services({
                     : "group w-full shrink-0 snap-start sm:w-[calc((100%-1.25rem)/2)] lg:w-[calc((100%-3.75rem)/4)]"
                 }
               >
-                <div className="flex h-full flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm transition duration-300 ease-out hover:-translate-y-2 hover:border-blue-100 hover:shadow-xl">
+                <div className="flex h-full flex-col overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm transition duration-300 ease-out  hover:border-blue-100 hover:shadow-xl">
                   <div className="relative">
                     <div className="relative aspect-[4/3] overflow-hidden bg-slate-100">
                       {service.image ? (

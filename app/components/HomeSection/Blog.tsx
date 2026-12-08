@@ -102,7 +102,7 @@ export default function Blog({
                   : "w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]"
               }
             >
-              <div className="h-full overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-lg">
+              <div className="h-full overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-sm transition duration-200  hover:shadow-lg">
                 <Link
                   href={`/blog/${post.slug.split("/").pop()}`}
                   className="group block h-full"
