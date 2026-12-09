@@ -51,7 +51,10 @@
             "components": [
               { "key": "PageBanner", "component": "BannerPage" },
               { "key": "About", "component": "HomeServiceAboutPage1" },
-              { "key": "MissionVision", "component": "HomeServiceMissionVision1" },
+              {
+                "key": "MissionVision",
+                "component": "HomeServiceMissionVision1"
+              },
               { "key": "CtaBanner", "component": "HomeServiceCtaBanner1" }
             ]
           },
@@ -65,7 +68,10 @@
           "mission": {
             "components": [
               { "key": "PageBanner", "component": "BannerPage" },
-              { "key": "MissionVision", "component": "HomeServiceMissionVision1" },
+              {
+                "key": "MissionVision",
+                "component": "HomeServiceMissionVision1"
+              },
               { "key": "CtaBanner", "component": "HomeServiceCtaBanner1" }
             ]
           },
@@ -663,11 +669,7 @@
                   "highlighted": "Your Doorstep"
                 },
                 "description": "From quick repairs to complete installation, our experienced technicians provide reliable and efficient air conditioning care for every home.",
-                "features": [
-                  "AC Repair",
-                  "AC Installation",
-                  "AC Maintenance"
-                ],
+                "features": ["AC Repair", "AC Installation", "AC Maintenance"],
                 "yearsExpertise": "15+",
                 "yearsLabel": "Years Expertise",
                 "mainImage": "/img4.jpg",
@@ -1365,65 +1367,65 @@
             "testimonialItems": [
               {
                 "id": 1,
-                "name": "Priya Sharma",
-                "role": "New Delhi",
-                "image": "/people/testimonial-5.webp",
+                "name": "James Wilson",
+                "role": "New York, USA",
+                "image": "/people/testimonial-1.webp",
                 "quote": "Excellent service! The technician was professional, arrived on time and fixed our AC perfectly. Highly recommended!",
                 "rating": 5
               },
               {
                 "id": 2,
-                "name": "Rahul Verma",
-                "role": "Noida",
-                "image": "/people/testimonial-1.webp",
+                "name": "Oliver Thompson",
+                "role": "London, UK",
+                "image": "/people/testimonial-5.webp",
                 "quote": "Very quick response and transparent pricing. My washing machine was repaired within an hour without any hassle.",
                 "rating": 5
               },
               {
                 "id": 3,
-                "name": "Anna Iyer",
-                "role": "Gurugram",
-                "image": "/people/testimonial-2.webp",
-                "quote": "Booked a deep cleaning and appliance checkup the team was polite, thorough, and left everything spotless.",
+                "name": "Emily Anderson",
+                "role": "Sydney, Australia",
+                "image": "/people/testimonial-3.webp",
+                "quote": "Booked a deep cleaning and appliance checkup. The team was polite, thorough, and left everything spotless.",
                 "rating": 5
               },
               {
                 "id": 4,
-                "name": "Vikram Singh",
-                "role": "Ghaziabad",
+                "name": "Hiroshi Tanaka",
+                "role": "Tokyo, Japan",
                 "image": "/people/testimonial-3.webp",
                 "quote": "The plumber arrived right on time and fixed our leakage issue neatly. Pricing was fair and the service was very professional.",
                 "rating": 5
               },
               {
                 "id": 5,
-                "name": "Neha Kapoor",
-                "role": "Faridabad",
+                "name": "Li Wei",
+                "role": "Shanghai, China",
                 "image": "/people/testimonial-4.webp",
-                "quote": "Booked an electrician through HomeEase and the experience was smooth from start to finish. Great workmanship and polite staff.",
+                "quote": "Booked an electrician and the experience was smooth from start to finish. Great workmanship and polite staff.",
                 "rating": 5
               },
               {
                 "id": 6,
-                "name": "Amit Patel",
-                "role": "Delhi",
+                "name": "Lucas Martin",
+                "role": "Toronto, Canada",
                 "image": "/people/testimonial-1.webp",
                 "quote": "Their deep cleaning team did an amazing job. Every corner of the house looked fresh and spotless. Will definitely book again.",
                 "rating": 5
               },
               {
                 "id": 7,
-                "name": "Sneha Reddy",
-                "role": "Noida",
-                "image": "/people/testimonial-2.webp",
+                "name": "Sophie Müller",
+                "role": "Berlin, Germany",
+                "image": "/people/testimonial-5.webp",
                 "quote": "Fast, reliable and honest service. The technician explained the issue clearly and completed the AC repair in no time.",
                 "rating": 5
               },
               {
                 "id": 8,
-                "name": "Karan Mehta",
-                "role": "Gurugram",
-                "image": "/people/testimonial-5.webp",
+                "name": "Daniel Brown",
+                "role": "Melbourne, Australia",
+                "image": "/people/testimonial-2.webp",
                 "quote": "HomeEase has become my go-to for home maintenance. Quality work, on-time visits, and very responsive customer support.",
                 "rating": 5
               }
@@ -1522,23 +1524,17 @@
               {
                 "iconName": "phone",
                 "iconTitle": "Phone",
-                "values": [
-                  "+1 0000 0000"
-                ]
+                "values": ["+1 0000 0000"]
               },
               {
                 "iconName": "mail",
                 "iconTitle": "Email",
-                "values": [
-                  "info@xyz.com"
-                ]
+                "values": ["info@xyz.com"]
               },
               {
                 "iconName": "map-pin",
                 "iconTitle": "Address",
-                "values": [
-                  "123 Travel Street, New York, USA"
-                ]
+                "values": ["123 Travel Street, New York, USA"]
               }
             ],
             "button": {
@@ -1974,149 +1970,101 @@
             "description": "From master technicians to customer support coordinators, our team is vetted, certified, and ready to help.",
             "members": [
               {
-                "id": "rajesh-kumar",
-                "slug": "rajesh-kumar",
-                "href": "/team/rajesh-kumar",
-                "name": "Rajesh Kumar",
+                "id": "james-wilson",
+                "slug": "james-wilson",
+                "href": "/team/james-wilson",
+                "name": "James Wilson",
                 "designation": "Lead AC & HVAC Specialist",
+                "location": "New York, USA",
                 "image": "/people/testimonial-1.webp",
-                "alt": "Rajesh Kumar, Lead AC and HVAC Specialist",
+                "alt": "James Wilson, Lead AC and HVAC Specialist",
                 "socials": [
-                  {
-                    "platform": "phone",
-                    "href": "tel:+1 0000 0000"
-                  },
-                  {
-                    "platform": "facebook",
-                    "href": "https://facebook.com"
-                  },
-                  {
-                    "platform": "email",
-                    "href": "mailto:info@xyz.com"
-                  }
+                  { "platform": "phone", "href": "tel:+12125550101" },
+                  { "platform": "facebook", "href": "https://facebook.com" },
+                  { "platform": "email", "href": "mailto:james@example.com" }
                 ]
               },
               {
-                "id": "sarah-fernandes",
-                "slug": "sarah-fernandes",
-                "href": "/team/sarah-fernandes",
-                "name": "Sarah Fernandes",
+                "id": "oliver-thompson",
+                "slug": "oliver-thompson",
+                "href": "/team/oliver-thompson",
+                "name": "Oliver Thompson",
                 "designation": "Operations & Service Coordinator",
+                "location": "London, UK",
                 "image": "/people/testimonial-2.webp",
-                "alt": "Sarah Fernandes, Operations and Service Coordinator",
+                "alt": "Oliver Thompson, Operations and Service Coordinator",
                 "socials": [
-                  {
-                    "platform": "phone",
-                    "href": "tel:++1 0000 0000"
-                  },
-                  {
-                    "platform": "facebook",
-                    "href": "https://facebook.com"
-                  },
-                  {
-                    "platform": "linkedin",
-                    "href": "https://linkedin.com"
-                  }
+                  { "platform": "phone", "href": "tel:+442079460102" },
+                  { "platform": "facebook", "href": "https://facebook.com" },
+                  { "platform": "linkedin", "href": "https://linkedin.com" }
                 ]
               },
               {
-                "id": "vikram-singh",
-                "slug": "vikram-singh",
-                "href": "/team/vikram-singh",
-                "name": "Vikram Singh",
+                "id": "hiroshi-tanaka",
+                "slug": "hiroshi-tanaka",
+                "href": "/team/hiroshi-tanaka",
+                "name": "Hiroshi Tanaka",
                 "designation": "Master Plumbing Technician",
+                "location": "Tokyo, Japan",
                 "image": "/people/testimonial-3.webp",
-                "alt": "Vikram Singh, Master Plumbing Technician",
+                "alt": "Hiroshi Tanaka, Master Plumbing Technician",
                 "socials": [
-                  {
-                    "platform": "phone",
-                    "href": "tel:+1 0000 0000"
-                  },
-                  {
-                    "platform": "facebook",
-                    "href": "https://facebook.com"
-                  },
-                  {
-                    "platform": "email",
-                    "href": "mailto:info@xyz.com"
-                  }
+                  { "platform": "phone", "href": "tel:+81355550103" },
+                  { "platform": "facebook", "href": "https://facebook.com" },
+                  { "platform": "email", "href": "mailto:hiroshi@example.com" }
                 ]
               },
               {
-                "id": "amit-sharma",
-                "slug": "amit-sharma",
-                "href": "/team/amit-sharma",
-                "name": "Amit Sharma",
+                "id": "li-wei",
+                "slug": "li-wei",
+                "href": "/team/li-wei",
+                "name": "Li Wei",
                 "designation": "Senior Electrical Engineer",
+                "location": "Shanghai, China",
                 "image": "/people/testimonial-4.webp",
-                "alt": "Amit Sharma, Senior Electrical Engineer",
+                "alt": "Li Wei, Senior Electrical Engineer",
                 "socials": [
-                  {
-                    "platform": "phone",
-                    "href": "tel:+1 0000 0000"
-                  },
-                  {
-                    "platform": "facebook",
-                    "href": "https://facebook.com"
-                  },
-                  {
-                    "platform": "twitter",
-                    "href": "https://x.com"
-                  }
+                  { "platform": "phone", "href": "tel:+862155550104" },
+                  { "platform": "facebook", "href": "https://facebook.com" },
+                  { "platform": "twitter", "href": "https://x.com" }
                 ]
               },
               {
-                "id": "neha-kapoor",
-                "slug": "neha-kapoor",
-                "href": "/team/neha-kapoor",
-                "name": "Neha Kapoor",
+                "id": "emily-anderson",
+                "slug": "emily-anderson",
+                "href": "/team/emily-anderson",
+                "name": "Emily Anderson",
                 "designation": "Customer Support Lead",
+                "location": "Sydney, Australia",
                 "image": "/people/testimonial-5.webp",
-                "alt": "Neha Kapoor, Customer Support Lead",
+                "alt": "Emily Anderson, Customer Support Lead",
                 "socials": [
-                  {
-                    "platform": "phone",
-                    "href": "tel:+1 0000 0000"
-                  },
-                  {
-                    "platform": "facebook",
-                    "href": "https://facebook.com"
-                  },
-                  {
-                    "platform": "linkedin",
-                    "href": "https://linkedin.com"
-                  }
+                  { "platform": "phone", "href": "tel:+61255550105" },
+                  { "platform": "facebook", "href": "https://facebook.com" },
+                  { "platform": "linkedin", "href": "https://linkedin.com" }
                 ]
               },
               {
-                "id": "marcus-dsouza",
-                "slug": "marcus-dsouza",
-                "href": "/team/marcus-dsouza",
-                "name": "Marcus D'Souza",
+                "id": "lucas-martin",
+                "slug": "lucas-martin",
+                "href": "/team/lucas-martin",
+                "name": "Lucas Martin",
                 "designation": "Carpentry & Finishing Expert",
+                "location": "Toronto, Canada",
                 "image": "/people/testimonial-6.webp",
-                "alt": "Marcus D'Souza, Carpentry and Finishing Expert",
+                "alt": "Lucas Martin, Carpentry and Finishing Expert",
                 "socials": [
-                  {
-                    "platform": "phone",
-                    "href": "tel:+1 0000 0000"
-                  },
-                  {
-                    "platform": "facebook",
-                    "href": "https://facebook.com"
-                  },
-                  {
-                    "platform": "email",
-                    "href": "mailto:info@xyz.com"
-                  }
+                  { "platform": "phone", "href": "tel:+14165550106" },
+                  { "platform": "facebook", "href": "https://facebook.com" },
+                  { "platform": "email", "href": "mailto:lucas@example.com" }
                 ]
               }
             ],
             "teamDetails": [
               {
-                "slug": "rajesh-kumar",
+                "slug": "james-wilson",
                 "experience": "9 years",
-                "bio": "Rajesh is a lead AC and HVAC specialist who helps homeowners stay comfortable through every season. He is known for careful diagnostics, clear explanations, and dependable repairs.",
+                "bio": "James is a lead AC and HVAC specialist based in New York, helping homeowners maintain comfortable indoor environments throughout the year. He is known for accurate diagnostics, clear explanations, and dependable repairs.",
                 "specialty": "AC & HVAC",
                 "skills": [
                   { "name": "Technical Skills", "percentage": 96 },
@@ -2125,9 +2073,9 @@
                 ]
               },
               {
-                "slug": "sarah-fernandes",
+                "slug": "oliver-thompson",
                 "experience": "7 years",
-                "bio": "Sarah coordinates home-service visits from the first request through completion. She keeps customers informed, matches each job with the right specialist, and makes sure every detail is followed up.",
+                "bio": "Oliver is a London-based operations and service coordinator who manages customer requests and specialist appointments. He ensures smooth scheduling, clear communication, and reliable service follow-ups.",
                 "specialty": "Service Coordination",
                 "skills": [
                   { "name": "Technical Skills", "percentage": 88 },
@@ -2136,9 +2084,9 @@
                 ]
               },
               {
-                "slug": "vikram-singh",
+                "slug": "hiroshi-tanaka",
                 "experience": "8 years",
-                "bio": "Vikram is a master plumbing technician experienced in everyday repairs, leak detection, and fixture installations. He takes a practical, tidy approach and explains the best options before work begins.",
+                "bio": "Hiroshi is a Tokyo-based plumbing specialist experienced in leak detection, pipe repairs, and fixture installations. He focuses on practical solutions, precise workmanship, and keeping customers informed.",
                 "specialty": "Plumbing",
                 "skills": [
                   { "name": "Technical Skills", "percentage": 95 },
@@ -2147,9 +2095,9 @@
                 ]
               },
               {
-                "slug": "amit-sharma",
+                "slug": "li-wei",
                 "experience": "10 years",
-                "bio": "Amit is a senior electrical engineer focused on safe, reliable electrical work in the home. He supports inspections, troubleshooting, and installations with close attention to detail.",
+                "bio": "Li is a senior electrical engineer based in Shanghai, specializing in safe residential electrical installations, inspections, and troubleshooting. He brings a detail-oriented approach to every project.",
                 "specialty": "Electrical Services",
                 "skills": [
                   { "name": "Technical Skills", "percentage": 98 },
@@ -2158,9 +2106,9 @@
                 ]
               },
               {
-                "slug": "neha-kapoor",
+                "slug": "emily-anderson",
                 "experience": "6 years",
-                "bio": "Neha leads customer support and helps homeowners find the right service for their needs. Her thoughtful communication and steady follow-through make the booking process simple.",
+                "bio": "Emily leads customer support in Sydney, helping homeowners identify the right services and coordinating their bookings. She is valued for her thoughtful communication and consistent customer care.",
                 "specialty": "Customer Support",
                 "skills": [
                   { "name": "Technical Skills", "percentage": 87 },
@@ -2169,9 +2117,9 @@
                 ]
               },
               {
-                "slug": "marcus-dsouza",
+                "slug": "lucas-martin",
                 "experience": "11 years",
-                "bio": "Marcus brings more than a decade of carpentry and finishing experience to repairs and custom home projects. He takes pride in precise workmanship and durable, clean finishes.",
+                "bio": "Lucas is a Toronto-based carpentry and finishing expert with more than a decade of experience in home repairs and custom projects. He takes pride in precise workmanship and durable, clean finishes.",
                 "specialty": "Carpentry & Finishing",
                 "skills": [
                   { "name": "Technical Skills", "percentage": 97 },
